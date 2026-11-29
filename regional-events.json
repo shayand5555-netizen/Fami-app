@@ -1,47 +1,8 @@
 {
-  "updatedAt": "2026-11-28T12:59:47.086Z",
+  "updatedAt": "2026-11-29T13:24:48.662Z",
   "region": "Hannover",
   "source": "Hannover.de",
   "events": [
-    {
-      "title": "Fairground Festival 2026",
-      "date": "2026-11-28",
-      "venue": "Messegelände / Halle 2",
-      "category": "Feste & Festivals",
-      "url": "https://www.hannover.de/Veranstaltungskalender/Feste-Festivals/Fairground-Festival-2026",
-      "featured": false
-    },
-    {
-      "title": "Flohmarkt auf der Neuen Bult",
-      "date": "2026-11-28",
-      "venue": "Pferderennbahn Neue Bult",
-      "category": "Märkte",
-      "url": "https://www.hannover.de/Veranstaltungskalender/M%C3%A4rkte/Flohmarkt-auf-der-Neuen-Bult",
-      "featured": false
-    },
-    {
-      "title": "Georgengarten Parkrun",
-      "date": "2026-11-28",
-      "venue": "Georgengarten",
-      "category": "Sport",
-      "url": "https://www.hannover.de/Veranstaltungskalender/Sport/Georgengarten-Parkrun",
-      "featured": false
-    },
-    {
-      "title": "Jim Knopf und die Wilde 13",
-      "date": "2026-11-28",
-      "venue": "GOP Varieté",
-      "category": "Kinder & Jugendliche",
-      "url": "https://www.hannover.de/Veranstaltungskalender/Kinder-Jugendliche/Jim-Knopf-und-die-Wilde-13",
-      "featured": false
-    },
-    {
-      "title": "Wochenmarkt Misburg",
-      "date": "2026-11-28",
-      "venue": "Hinter der Alten Burg / Storchendamm, 30629 Hannover",
-      "category": "Misburg-Anderten",
-      "url": "https://www.hannover.de/Kultur-Freizeit/Freizeit-Sport/Shopping-M%C3%A4rkte/Wochen-Bauernm%C3%A4rkte/Wochenm%C3%A4rkte-in-der-Stadt/Wochenm%C3%A4rkte-nach-Stadtteilen/Wochenmarkt-Misburg"
-    },
     {
       "title": "Flohmarkt - Standplätze bereits ausgebucht",
       "date": "2026-11-29",
@@ -315,6 +276,14 @@
       "venue": "Swiss Life Hall",
       "category": "Sport",
       "url": "https://www.hannover.de/Veranstaltungskalender/Sport/The-Harlem-Globetrotters-Rivalry-Tour",
+      "featured": false
+    },
+    {
+      "title": "Akkordeonale 2027",
+      "date": "2027-04-29",
+      "venue": "Schloss Landestrost",
+      "category": "Feste & Festivals",
+      "url": "https://www.hannover.de/Veranstaltungskalender/Feste-Festivals/Akkordeonale-2027",
       "featured": false
     }
   ]

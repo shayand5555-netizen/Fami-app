@@ -1,46 +1,14 @@
 {
-  "updatedAt": "2026-11-29T13:24:48.662Z",
+  "updatedAt": "2026-11-30T15:27:51.867Z",
   "region": "Hannover",
   "source": "Hannover.de",
   "events": [
     {
-      "title": "Flohmarkt - Standplätze bereits ausgebucht",
-      "date": "2026-11-29",
-      "venue": "Bürgerhaus Misburg",
-      "category": "Misburg-Anderten",
-      "url": "https://www.hannover.de/Kultur-Freizeit/Freizeit-Sport/Freizeiteinrichtungen/Freizeitheime-Stadtteilzentren/B%C3%BCrgerhaus-Misburg/Alle-Veranstaltungen-Kurse/Flohmarkt-Standpl%C3%A4tze-bereits-ausgebucht",
-      "featured": false
-    },
-    {
-      "title": "Geschichte zum Ausprobieren 2026",
-      "date": "2026-11-29",
-      "venue": "Hannover Kiosk",
-      "category": "Kinder & Jugendliche",
-      "url": "https://www.hannover.de/Veranstaltungskalender/Kinder-Jugendliche/Geschichte-zum-Ausprobieren-2026",
-      "featured": false
-    },
-    {
-      "title": "Ich hab da so ein Gefühl",
-      "date": "2026-11-29",
-      "venue": "Kulturzentrum Pavillon",
-      "category": "Kinder & Jugendliche",
-      "url": "https://www.hannover.de/Veranstaltungskalender/Kinder-Jugendliche/Ich-hab-da-so-ein-Gef%C3%BChl",
-      "featured": false
-    },
-    {
-      "title": "Rumpelstilzchen",
-      "date": "2026-11-29",
-      "venue": "MeRz Theater",
-      "category": "Kinder & Jugendliche",
-      "url": "https://www.hannover.de/Veranstaltungskalender/Kinder-Jugendliche/Rumpelstilzchen",
-      "featured": false
-    },
-    {
-      "title": "SPIEL:ZEIT Experimente Klängen | AUSGEBUCHT!",
-      "date": "2026-11-29",
+      "title": "Calliope - Mein erster Minicomputer",
+      "date": "2026-11-30",
       "venue": "Freizeitheim Vahrenwald",
       "category": "Kinder & Jugendliche",
-      "url": "https://www.hannover.de/Veranstaltungskalender/Kinder-Jugendliche/SPIEL-ZEIT-Experimente-Kl%C3%A4ngen-|-AUSGEBUCHT",
+      "url": "https://www.hannover.de/Veranstaltungskalender/Kinder-Jugendliche/Calliope-Mein-erster-Minicomputer",
       "featured": false
     },
     {
@@ -49,14 +17,6 @@
       "venue": "Freizeitheim Vahrenwald",
       "category": "Kinder & Jugendliche",
       "url": "https://www.hannover.de/Veranstaltungskalender/Kinder-Jugendliche/Die-Jugendgruppe-BE-TwEEN-2026",
-      "featured": false
-    },
-    {
-      "title": "Solawi Winterfest",
-      "date": "2026-11-30",
-      "venue": "Gärtnerei Solawi Bunte Beete",
-      "category": "Feste & Festivals",
-      "url": "https://www.hannover.de/Veranstaltungskalender/Feste-Festivals/Solawi-Winterfest",
       "featured": false
     },
     {
@@ -96,6 +56,14 @@
       "venue": "Liebfrauenkirche",
       "category": "Feste & Festivals",
       "url": "https://www.hannover.de/Veranstaltungskalender/Feste-Festivals/Lichterfest-in-Neustadt-a.-Rbge",
+      "featured": false
+    },
+    {
+      "title": "Winter-Galaball Hannover 2026 mit Evgeny Vinokurov",
+      "date": "2026-12-05",
+      "venue": "Region Hannover",
+      "category": "Feste & Festivals",
+      "url": "https://www.hannover.de/Veranstaltungskalender/Feste-Festivals/Winter-Galaball-Hannover-2026-mit-Evgeny-Vinokurov",
       "featured": false
     },
     {

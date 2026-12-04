@@ -1,38 +1,14 @@
 {
-  "updatedAt": "2026-12-03T03:49:35.572Z",
+  "updatedAt": "2026-12-04T05:14:02.962Z",
   "region": "Hannover",
   "source": "Hannover.de",
   "events": [
     {
-      "title": "3D-Drucker-Führerschein",
-      "date": "2026-12-03",
-      "venue": "Stadtbibliothek",
+      "title": "Adventskalender an der Leine",
+      "date": "2026-12-04",
+      "venue": "Stadtteilzentrum Lister Turm",
       "category": "Kinder & Jugendliche",
-      "url": "https://www.hannover.de/Veranstaltungskalender/Kinder-Jugendliche/3D-Drucker-F%C3%BChrerschein",
-      "featured": false
-    },
-    {
-      "title": "Bülent Ceylan: Diktatürk",
-      "date": "2026-12-03",
-      "venue": "Theater am Aegi",
-      "category": "Bühnen",
-      "url": "https://www.hannover.de/Veranstaltungskalender/B%C3%BChnen/B%C3%BClent-Ceylan-Diktat%C3%BCrk",
-      "featured": false
-    },
-    {
-      "title": "Der unsichtbare Mann",
-      "date": "2026-12-03",
-      "venue": "Ballhof Eins",
-      "category": "Bühnen",
-      "url": "https://www.hannover.de/Veranstaltungskalender/B%C3%BChnen/Der-unsichtbare-Mann",
-      "featured": false
-    },
-    {
-      "title": "HannoverSingInternational",
-      "date": "2026-12-03",
-      "venue": "Kulturzentrum Pavillon",
-      "category": "Bühnen",
-      "url": "https://www.hannover.de/Veranstaltungskalender/B%C3%BChnen/HannoverSingInternational",
+      "url": "https://www.hannover.de/Veranstaltungskalender/Kinder-Jugendliche/Adventskalender-an-der-Leine",
       "featured": false
     },
     {
@@ -68,6 +44,14 @@
       "featured": false
     },
     {
+      "title": "Haus zur Sonne",
+      "date": "2026-12-04",
+      "venue": "Schauspielhaus",
+      "category": "Bühnen",
+      "url": "https://www.hannover.de/Veranstaltungskalender/B%C3%BChnen/Haus-zur-Sonne",
+      "featured": false
+    },
+    {
       "title": "Nacht der Pferde 2026",
       "date": "2026-12-04",
       "venue": "Messegelände Hannover",
@@ -84,11 +68,43 @@
       "featured": false
     },
     {
+      "title": "Willkommen in Mitmischingen – Wer hat hier das Sagen?",
+      "date": "2026-12-04",
+      "venue": "Kindermuseum Zinnober",
+      "category": "Kinder & Jugendliche",
+      "url": "https://www.hannover.de/Veranstaltungskalender/Kinder-Jugendliche/Willkommen-in-Mitmischingen-%E2%80%93-Wer-hat-hier-das-Sagen",
+      "featured": false
+    },
+    {
+      "title": "Wintermarkt in der Tourist Infomation",
+      "date": "2026-12-04",
+      "venue": "Tourist Information am Hauptbahnhof",
+      "category": "Märkte",
+      "url": "https://www.hannover.de/Veranstaltungskalender/M%C3%A4rkte/Wintermarkt-in-der-Tourist-Infomation",
+      "featured": false
+    },
+    {
+      "title": "Das offene Foyer der Staatsoper Hannover",
+      "date": "2026-12-05",
+      "venue": "Opernhaus Hannover",
+      "category": "Bühnen",
+      "url": "https://www.hannover.de/Veranstaltungskalender/B%C3%BChnen/Das-offene-Foyer-der-Staatsoper-Hannover",
+      "featured": false
+    },
+    {
       "title": "Flohmarkt auf der Neuen Bult",
       "date": "2026-12-05",
       "venue": "Pferderennbahn Neue Bult",
       "category": "Märkte",
       "url": "https://www.hannover.de/Veranstaltungskalender/M%C3%A4rkte/Flohmarkt-auf-der-Neuen-Bult",
+      "featured": false
+    },
+    {
+      "title": "Georgengarten Parkrun",
+      "date": "2026-12-05",
+      "venue": "Georgengarten",
+      "category": "Sport",
+      "url": "https://www.hannover.de/Veranstaltungskalender/Sport/Georgengarten-Parkrun",
       "featured": false
     },
     {
@@ -108,11 +124,43 @@
       "featured": false
     },
     {
+      "title": "Kindertheater | Der Koffer",
+      "date": "2026-12-05",
+      "venue": "Freizeitheim Vahrenwald",
+      "category": "Kinder & Jugendliche",
+      "url": "https://www.hannover.de/Veranstaltungskalender/Kinder-Jugendliche/Kindertheater-|-Der-Koffer",
+      "featured": false
+    },
+    {
       "title": "Lichterfest in Neustadt a. Rbge.",
       "date": "2026-12-05",
       "venue": "Liebfrauenkirche",
       "category": "Feste & Festivals",
       "url": "https://www.hannover.de/Veranstaltungskalender/Feste-Festivals/Lichterfest-in-Neustadt-a.-Rbge",
+      "featured": false
+    },
+    {
+      "title": "MiMaMo: Die Pferde-Kinder-Pony-Show",
+      "date": "2026-12-05",
+      "venue": "Messegelände Hannover",
+      "category": "Kinder & Jugendliche",
+      "url": "https://www.hannover.de/Veranstaltungskalender/Kinder-Jugendliche/MiMaMo-Die-Pferde-Kinder-Pony-Show",
+      "featured": false
+    },
+    {
+      "title": "Tarzan – Das Musical",
+      "date": "2026-12-05",
+      "venue": "Theater am Aegi",
+      "category": "Kinder & Jugendliche",
+      "url": "https://www.hannover.de/Veranstaltungskalender/Kinder-Jugendliche/Tarzan-%E2%80%93-Das-Musical",
+      "featured": false
+    },
+    {
+      "title": "Weihnachtsstück \"Der Zauberer von OZ\"",
+      "date": "2026-12-05",
+      "venue": "Stadtteilzentrum Lister Turm",
+      "category": "Kinder & Jugendliche",
+      "url": "https://www.hannover.de/Veranstaltungskalender/Kinder-Jugendliche/Weihnachtsst%C3%BCck-%22Der-Zauberer-von-OZ%22",
       "featured": false
     },
     {

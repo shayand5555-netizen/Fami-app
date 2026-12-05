@@ -1,88 +1,8 @@
 {
-  "updatedAt": "2026-12-04T05:14:02.962Z",
+  "updatedAt": "2026-12-05T13:21:01.448Z",
   "region": "Hannover",
   "source": "Hannover.de",
   "events": [
-    {
-      "title": "Adventskalender an der Leine",
-      "date": "2026-12-04",
-      "venue": "Stadtteilzentrum Lister Turm",
-      "category": "Kinder & Jugendliche",
-      "url": "https://www.hannover.de/Veranstaltungskalender/Kinder-Jugendliche/Adventskalender-an-der-Leine",
-      "featured": false
-    },
-    {
-      "title": "All the Sex I've Ever Had",
-      "date": "2026-12-04",
-      "venue": "Schauspielhaus",
-      "category": "Bühnen",
-      "url": "https://www.hannover.de/Veranstaltungskalender/B%C3%BChnen/All-the-Sex-I%27ve-Ever-Had",
-      "featured": false
-    },
-    {
-      "title": "Der Sandmann",
-      "date": "2026-12-04",
-      "venue": "Ballhof Eins",
-      "category": "Bühnen",
-      "url": "https://www.hannover.de/Veranstaltungskalender/B%C3%BChnen/Der-Sandmann",
-      "featured": false
-    },
-    {
-      "title": "Hannover Scorpions vs. Herforder Ice Dragons",
-      "date": "2026-12-04",
-      "venue": "Eisstadion Mellendorf",
-      "category": "Sport",
-      "url": "https://www.hannover.de/Veranstaltungskalender/Sport/Hannover-Scorpions-vs.-Herforder-Ice-Dragons",
-      "featured": false
-    },
-    {
-      "title": "Hänsel und Gretel",
-      "date": "2026-12-04",
-      "venue": "Opernhaus Hannover",
-      "category": "Bühnen",
-      "url": "https://www.hannover.de/Veranstaltungskalender/B%C3%BChnen/H%C3%A4nsel-und-Gretel",
-      "featured": false
-    },
-    {
-      "title": "Haus zur Sonne",
-      "date": "2026-12-04",
-      "venue": "Schauspielhaus",
-      "category": "Bühnen",
-      "url": "https://www.hannover.de/Veranstaltungskalender/B%C3%BChnen/Haus-zur-Sonne",
-      "featured": false
-    },
-    {
-      "title": "Nacht der Pferde 2026",
-      "date": "2026-12-04",
-      "venue": "Messegelände Hannover",
-      "category": "Bühnen",
-      "url": "https://www.hannover.de/Veranstaltungskalender/B%C3%BChnen/Nacht-der-Pferde-2026",
-      "featured": false
-    },
-    {
-      "title": "Weihnachtliches Bilderbuchkino mit Musik",
-      "date": "2026-12-04",
-      "venue": "Jugendbibliothek und Stadtbibliothek List",
-      "category": "Kinder & Jugendliche",
-      "url": "https://www.hannover.de/Veranstaltungskalender/Kinder-Jugendliche/Weihnachtliches-Bilderbuchkino-mit-Musik",
-      "featured": false
-    },
-    {
-      "title": "Willkommen in Mitmischingen – Wer hat hier das Sagen?",
-      "date": "2026-12-04",
-      "venue": "Kindermuseum Zinnober",
-      "category": "Kinder & Jugendliche",
-      "url": "https://www.hannover.de/Veranstaltungskalender/Kinder-Jugendliche/Willkommen-in-Mitmischingen-%E2%80%93-Wer-hat-hier-das-Sagen",
-      "featured": false
-    },
-    {
-      "title": "Wintermarkt in der Tourist Infomation",
-      "date": "2026-12-04",
-      "venue": "Tourist Information am Hauptbahnhof",
-      "category": "Märkte",
-      "url": "https://www.hannover.de/Veranstaltungskalender/M%C3%A4rkte/Wintermarkt-in-der-Tourist-Infomation",
-      "featured": false
-    },
     {
       "title": "Das offene Foyer der Staatsoper Hannover",
       "date": "2026-12-05",
@@ -148,6 +68,14 @@
       "featured": false
     },
     {
+      "title": "Rumpelstilzchen",
+      "date": "2026-12-05",
+      "venue": "MeRz Theater",
+      "category": "Kinder & Jugendliche",
+      "url": "https://www.hannover.de/Veranstaltungskalender/Kinder-Jugendliche/Rumpelstilzchen",
+      "featured": false
+    },
+    {
       "title": "Tarzan – Das Musical",
       "date": "2026-12-05",
       "venue": "Theater am Aegi",
@@ -179,6 +107,14 @@
       "url": "https://www.hannover.de/Kultur-Freizeit/Freizeit-Sport/Shopping-M%C3%A4rkte/Wochen-Bauernm%C3%A4rkte/Wochenm%C3%A4rkte-in-der-Stadt/Wochenm%C3%A4rkte-nach-Stadtteilen/Wochenmarkt-Misburg"
     },
     {
+      "title": "\"Open Sunday“: Bewegung für Kids",
+      "date": "2026-12-06",
+      "venue": "Grundschule Herrenhausen",
+      "category": "Kinder & Jugendliche",
+      "url": "https://www.hannover.de/Veranstaltungskalender/Kinder-Jugendliche/%22Open-Sunday%E2%80%9C-Bewegung-f%C3%BCr-Kids",
+      "featured": false
+    },
+    {
       "title": "Die Recken vs. HSG Wetzlar",
       "date": "2026-12-06",
       "venue": "ZAG-Arena",
@@ -187,11 +123,27 @@
       "featured": false
     },
     {
+      "title": "Hannover Indians vs. TecArt Black Dragons",
+      "date": "2026-12-06",
+      "venue": "Eisstadion am Pferdeturm",
+      "category": "Sport",
+      "url": "https://www.hannover.de/Veranstaltungskalender/Sport/Hannover-Indians-vs.-TecArt-Black-Dragons",
+      "featured": false
+    },
+    {
       "title": "Offener Palettengarten Misburg-Anderten",
       "date": "2026-12-09",
       "venue": "Bürgerhaus Misburg",
       "category": "Misburg-Anderten",
       "url": "https://www.hannover.de/Kultur-Freizeit/Freizeit-Sport/Freizeiteinrichtungen/Freizeitheime-Stadtteilzentren/B%C3%BCrgerhaus-Misburg/Alle-Veranstaltungen-Kurse"
+    },
+    {
+      "title": "Hannover Indians vs. Herner EV Miners",
+      "date": "2026-12-11",
+      "venue": "Eisstadion am Pferdeturm",
+      "category": "Sport",
+      "url": "https://www.hannover.de/Veranstaltungskalender/Sport/Hannover-Indians-vs.-Herner-EV-Miners",
+      "featured": false
     },
     {
       "title": "Zwischen zwei Weihnachtswelten",
@@ -217,11 +169,27 @@
       "url": "https://www.hannover.de/Kultur-Freizeit/Freizeit-Sport/Shopping-M%C3%A4rkte/Wochen-Bauernm%C3%A4rkte/Wochenm%C3%A4rkte-in-der-Stadt/Wochenm%C3%A4rkte-nach-Stadtteilen/Wochenmarkt-Misburg"
     },
     {
+      "title": "Hannover Scorpions vs. Herforder Ice Dragons",
+      "date": "2026-12-13",
+      "venue": "Eisstadion Mellendorf",
+      "category": "Sport",
+      "url": "https://www.hannover.de/Veranstaltungskalender/Sport/Hannover-Scorpions-vs.-Herforder-Ice-Dragons2",
+      "featured": false
+    },
+    {
       "title": "Winterbasar",
       "date": "2026-12-13",
       "venue": "Freizeitheim Vahrenwald",
       "category": "Märkte",
       "url": "https://www.hannover.de/Veranstaltungskalender/M%C3%A4rkte/Winterbasar",
+      "featured": false
+    },
+    {
+      "title": "Hannover Scorpions vs. Indians Hannover",
+      "date": "2026-12-18",
+      "venue": "Eisstadion Mellendorf",
+      "category": "Sport",
+      "url": "https://www.hannover.de/Veranstaltungskalender/Sport/Hannover-Scorpions-vs.-Indians-Hannover",
       "featured": false
     },
     {
@@ -245,14 +213,6 @@
       "venue": "Heinz-von-Heiden-Arena",
       "category": "Sport",
       "url": "https://www.hannover.de/Veranstaltungskalender/Sport/Hannover-96-vs.-1.-FC-Kaiserslautern",
-      "featured": false
-    },
-    {
-      "title": "Handball-WM in Hannover",
-      "date": "2027-01-20",
-      "venue": "ZAG-Arena",
-      "category": "Sport",
-      "url": "https://www.hannover.de/Veranstaltungskalender/Sport/Handball-WM-in-Hannover",
       "featured": false
     },
     {
@@ -333,22 +293,6 @@
       "venue": "Schützenplatz Hannover",
       "category": "Feste & Festivals",
       "url": "https://www.hannover.de/Veranstaltungskalender/Feste-Festivals/Fr%C3%BChlingsfest-Hannover-2027",
-      "featured": false
-    },
-    {
-      "title": "35. Hannover Marathon",
-      "date": "2027-04-11",
-      "venue": "Platz der Menschenrechte (ehemals Trammplatz)",
-      "category": "Sport",
-      "url": "https://www.hannover.de/Veranstaltungskalender/Sport/35.-Hannover-Marathon",
-      "featured": false
-    },
-    {
-      "title": "The Harlem Globetrotters: Rivalry-Tour",
-      "date": "2027-04-25",
-      "venue": "Swiss Life Hall",
-      "category": "Sport",
-      "url": "https://www.hannover.de/Veranstaltungskalender/Sport/The-Harlem-Globetrotters-Rivalry-Tour",
       "featured": false
     },
     {

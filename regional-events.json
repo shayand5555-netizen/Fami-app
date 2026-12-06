@@ -1,119 +1,8 @@
 {
-  "updatedAt": "2026-12-05T13:21:01.448Z",
+  "updatedAt": "2026-12-06T13:30:18.763Z",
   "region": "Hannover",
   "source": "Hannover.de",
   "events": [
-    {
-      "title": "Das offene Foyer der Staatsoper Hannover",
-      "date": "2026-12-05",
-      "venue": "Opernhaus Hannover",
-      "category": "Bühnen",
-      "url": "https://www.hannover.de/Veranstaltungskalender/B%C3%BChnen/Das-offene-Foyer-der-Staatsoper-Hannover",
-      "featured": false
-    },
-    {
-      "title": "Flohmarkt auf der Neuen Bult",
-      "date": "2026-12-05",
-      "venue": "Pferderennbahn Neue Bult",
-      "category": "Märkte",
-      "url": "https://www.hannover.de/Veranstaltungskalender/M%C3%A4rkte/Flohmarkt-auf-der-Neuen-Bult",
-      "featured": false
-    },
-    {
-      "title": "Georgengarten Parkrun",
-      "date": "2026-12-05",
-      "venue": "Georgengarten",
-      "category": "Sport",
-      "url": "https://www.hannover.de/Veranstaltungskalender/Sport/Georgengarten-Parkrun",
-      "featured": false
-    },
-    {
-      "title": "Hannover 96 vs. Hertha BSC",
-      "date": "2026-12-05",
-      "venue": "Heinz-von-Heiden-Arena",
-      "category": "Sport",
-      "url": "https://www.hannover.de/Veranstaltungskalender/Sport/Hannover-96-vs.-Hertha-BSC",
-      "featured": false
-    },
-    {
-      "title": "Jim Knopf und die Wilde 13",
-      "date": "2026-12-05",
-      "venue": "GOP Varieté",
-      "category": "Kinder & Jugendliche",
-      "url": "https://www.hannover.de/Veranstaltungskalender/Kinder-Jugendliche/Jim-Knopf-und-die-Wilde-13",
-      "featured": false
-    },
-    {
-      "title": "Kindertheater | Der Koffer",
-      "date": "2026-12-05",
-      "venue": "Freizeitheim Vahrenwald",
-      "category": "Kinder & Jugendliche",
-      "url": "https://www.hannover.de/Veranstaltungskalender/Kinder-Jugendliche/Kindertheater-|-Der-Koffer",
-      "featured": false
-    },
-    {
-      "title": "Lichterfest in Neustadt a. Rbge.",
-      "date": "2026-12-05",
-      "venue": "Liebfrauenkirche",
-      "category": "Feste & Festivals",
-      "url": "https://www.hannover.de/Veranstaltungskalender/Feste-Festivals/Lichterfest-in-Neustadt-a.-Rbge",
-      "featured": false
-    },
-    {
-      "title": "MiMaMo: Die Pferde-Kinder-Pony-Show",
-      "date": "2026-12-05",
-      "venue": "Messegelände Hannover",
-      "category": "Kinder & Jugendliche",
-      "url": "https://www.hannover.de/Veranstaltungskalender/Kinder-Jugendliche/MiMaMo-Die-Pferde-Kinder-Pony-Show",
-      "featured": false
-    },
-    {
-      "title": "Rumpelstilzchen",
-      "date": "2026-12-05",
-      "venue": "MeRz Theater",
-      "category": "Kinder & Jugendliche",
-      "url": "https://www.hannover.de/Veranstaltungskalender/Kinder-Jugendliche/Rumpelstilzchen",
-      "featured": false
-    },
-    {
-      "title": "Tarzan – Das Musical",
-      "date": "2026-12-05",
-      "venue": "Theater am Aegi",
-      "category": "Kinder & Jugendliche",
-      "url": "https://www.hannover.de/Veranstaltungskalender/Kinder-Jugendliche/Tarzan-%E2%80%93-Das-Musical",
-      "featured": false
-    },
-    {
-      "title": "Weihnachtsstück \"Der Zauberer von OZ\"",
-      "date": "2026-12-05",
-      "venue": "Stadtteilzentrum Lister Turm",
-      "category": "Kinder & Jugendliche",
-      "url": "https://www.hannover.de/Veranstaltungskalender/Kinder-Jugendliche/Weihnachtsst%C3%BCck-%22Der-Zauberer-von-OZ%22",
-      "featured": false
-    },
-    {
-      "title": "Winter-Galaball Hannover 2026 mit Evgeny Vinokurov",
-      "date": "2026-12-05",
-      "venue": "Region Hannover",
-      "category": "Feste & Festivals",
-      "url": "https://www.hannover.de/Veranstaltungskalender/Feste-Festivals/Winter-Galaball-Hannover-2026-mit-Evgeny-Vinokurov",
-      "featured": false
-    },
-    {
-      "title": "Wochenmarkt Misburg",
-      "date": "2026-12-05",
-      "venue": "Hinter der Alten Burg / Storchendamm, 30629 Hannover",
-      "category": "Misburg-Anderten",
-      "url": "https://www.hannover.de/Kultur-Freizeit/Freizeit-Sport/Shopping-M%C3%A4rkte/Wochen-Bauernm%C3%A4rkte/Wochenm%C3%A4rkte-in-der-Stadt/Wochenm%C3%A4rkte-nach-Stadtteilen/Wochenmarkt-Misburg"
-    },
-    {
-      "title": "\"Open Sunday“: Bewegung für Kids",
-      "date": "2026-12-06",
-      "venue": "Grundschule Herrenhausen",
-      "category": "Kinder & Jugendliche",
-      "url": "https://www.hannover.de/Veranstaltungskalender/Kinder-Jugendliche/%22Open-Sunday%E2%80%9C-Bewegung-f%C3%BCr-Kids",
-      "featured": false
-    },
     {
       "title": "Die Recken vs. HSG Wetzlar",
       "date": "2026-12-06",
@@ -128,6 +17,30 @@
       "venue": "Eisstadion am Pferdeturm",
       "category": "Sport",
       "url": "https://www.hannover.de/Veranstaltungskalender/Sport/Hannover-Indians-vs.-TecArt-Black-Dragons",
+      "featured": false
+    },
+    {
+      "title": "Ich hab da so ein Gefühl",
+      "date": "2026-12-06",
+      "venue": "Kulturzentrum Pavillon",
+      "category": "Kinder & Jugendliche",
+      "url": "https://www.hannover.de/Veranstaltungskalender/Kinder-Jugendliche/Ich-hab-da-so-ein-Gef%C3%BChl",
+      "featured": false
+    },
+    {
+      "title": "Schattentheater selber machen | Familienangebot",
+      "date": "2026-12-06",
+      "venue": "Freizeitheim Vahrenwald",
+      "category": "Kinder & Jugendliche",
+      "url": "https://www.hannover.de/Veranstaltungskalender/Kinder-Jugendliche/Schattentheater-selber-machen-|-Familienangebot",
+      "featured": false
+    },
+    {
+      "title": "Singen von Anfang an",
+      "date": "2026-12-06",
+      "venue": "Stadtbibliothek",
+      "category": "Kinder & Jugendliche",
+      "url": "https://www.hannover.de/Veranstaltungskalender/Kinder-Jugendliche/Singen-von-Anfang-an",
       "featured": false
     },
     {
@@ -216,6 +129,14 @@
       "featured": false
     },
     {
+      "title": "Hannover Scorpions vs. Rostock Piranhas",
+      "date": "2026-12-23",
+      "venue": "Eisstadion Mellendorf",
+      "category": "Sport",
+      "url": "https://www.hannover.de/Veranstaltungskalender/Sport/Hannover-Scorpions-vs.-Rostock-Piranhas",
+      "featured": false
+    },
+    {
       "title": "Stadtteilfest | Gemeinsam leuchten",
       "date": "2027-01-22",
       "venue": "Freizeitheim Vahrenwald",
@@ -301,6 +222,22 @@
       "venue": "Schloss Landestrost",
       "category": "Feste & Festivals",
       "url": "https://www.hannover.de/Veranstaltungskalender/Feste-Festivals/Akkordeonale-2027",
+      "featured": false
+    },
+    {
+      "title": "44. Maikäfertreffen",
+      "date": "2027-05-01",
+      "venue": "Messeparkplatz West",
+      "category": "Feste & Festivals",
+      "url": "https://www.hannover.de/Veranstaltungskalender/Feste-Festivals/44.-Maik%C3%A4fertreffen",
+      "featured": false
+    },
+    {
+      "title": "27. Hannoversche Pflanzentage",
+      "date": "2027-05-08",
+      "venue": "Stadtpark Hannover",
+      "category": "Feste & Festivals",
+      "url": "https://www.hannover.de/Veranstaltungskalender/Feste-Festivals/27.-Hannoversche-Pflanzentage",
       "featured": false
     }
   ]

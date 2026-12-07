@@ -1,46 +1,182 @@
 {
-  "updatedAt": "2026-12-06T13:30:18.763Z",
+  "updatedAt": "2026-12-07T15:21:46.096Z",
   "region": "Hannover",
   "source": "Hannover.de",
   "events": [
     {
-      "title": "Die Recken vs. HSG Wetzlar",
-      "date": "2026-12-06",
-      "venue": "ZAG-Arena",
-      "category": "Sport",
-      "url": "https://www.hannover.de/Veranstaltungskalender/Sport/Die-Recken-vs.-HSG-Wetzlar",
+      "title": "Adventskalender an der Leine",
+      "date": "2026-12-07",
+      "venue": "Stadtteilzentrum Lister Turm",
+      "category": "Kinder & Jugendliche",
+      "url": "https://www.hannover.de/Veranstaltungskalender/Kinder-Jugendliche/Adventskalender-an-der-Leine",
       "featured": false
     },
     {
-      "title": "Hannover Indians vs. TecArt Black Dragons",
-      "date": "2026-12-06",
-      "venue": "Eisstadion am Pferdeturm",
-      "category": "Sport",
-      "url": "https://www.hannover.de/Veranstaltungskalender/Sport/Hannover-Indians-vs.-TecArt-Black-Dragons",
+      "title": "Calliope - Mein erster Minicomputer",
+      "date": "2026-12-07",
+      "venue": "Freizeitheim Vahrenwald",
+      "category": "Kinder & Jugendliche",
+      "url": "https://www.hannover.de/Veranstaltungskalender/Kinder-Jugendliche/Calliope-Mein-erster-Minicomputer",
+      "featured": false
+    },
+    {
+      "title": "Die Frau mit den vier Armen",
+      "date": "2026-12-07",
+      "venue": "Ballhof Zwei",
+      "category": "Bühnen",
+      "url": "https://www.hannover.de/Veranstaltungskalender/B%C3%BChnen/Die-Frau-mit-den-vier-Armen",
+      "featured": false
+    },
+    {
+      "title": "Die Jugendgruppe BE:TwEEN 2026",
+      "date": "2026-12-07",
+      "venue": "Freizeitheim Vahrenwald",
+      "category": "Kinder & Jugendliche",
+      "url": "https://www.hannover.de/Veranstaltungskalender/Kinder-Jugendliche/Die-Jugendgruppe-BE-TwEEN-2026",
+      "featured": false
+    },
+    {
+      "title": "Eintauchen in die Virtual Reality",
+      "date": "2026-12-07",
+      "venue": "Region Hannover",
+      "category": "Kinder & Jugendliche",
+      "url": "https://www.hannover.de/Veranstaltungskalender/Kinder-Jugendliche/Eintauchen-in-die-Virtual-Reality",
+      "featured": false
+    },
+    {
+      "title": "Kreativ sein im Alter | Kurs für Senior*innen (60+)",
+      "date": "2026-12-07",
+      "venue": "Stadtteilzentrum Lister Turm",
+      "category": "Kostenlos",
+      "url": "https://www.hannover.de/Veranstaltungskalender/Kostenlos/Kreativ-sein-im-Alter-|-Kurs-f%C3%BCr-Senior*innen-60",
+      "featured": false
+    },
+    {
+      "title": "Kreativkurs für Jugendliche | Творчий курс для молоді",
+      "date": "2026-12-07",
+      "venue": "Stadtteilzentrum Lister Turm",
+      "category": "Kostenlos",
+      "url": "https://www.hannover.de/Veranstaltungskalender/Kostenlos/Kreativkurs-f%C3%BCr-Jugendliche-|-%D0%A2%D0%B2%D0%BE%D1%80%D1%87%D0%B8%D0%B9-%D0%BA%D1%83%D1%80%D1%81-%D0%B4%D0%BB%D1%8F-%D0%BC%D0%BE%D0%BB%D0%BE%D0%B4%D1%96",
+      "featured": false
+    },
+    {
+      "title": "Last Christmas Miracle",
+      "date": "2026-12-07",
+      "venue": "Theater am Aegi",
+      "category": "Bühnen",
+      "url": "https://www.hannover.de/Veranstaltungskalender/B%C3%BChnen/Last-Christmas-Miracle",
+      "featured": false
+    },
+    {
+      "title": "Lebendiger Adventskalender 2026 in Misburg-Anderten",
+      "date": "2026-12-07",
+      "venue": "Verschiedene Veranstaltungsorte in Hannover",
+      "category": "Misburg-Anderten",
+      "url": "https://www.hannover.de/Kultur-Freizeit/Freizeit-Sport/Freizeiteinrichtungen/Freizeitheime-Stadtteilzentren/B%C3%BCrgerhaus-Misburg/Alle-Veranstaltungen-Kurse/Lebendiger-Adventskalender-2026-in-Misburg-Anderten",
+      "featured": false
+    },
+    {
+      "title": "Sea Life Hannover: Von der Leine bis zum Tropenwald",
+      "date": "2026-12-07",
+      "venue": "SEA LIFE Hannover",
+      "category": "Kinder & Jugendliche",
+      "url": "https://www.hannover.de/Veranstaltungskalender/Kinder-Jugendliche/Sea-Life-Hannover-Von-der-Leine-bis-zum-Tropenwald",
+      "featured": false
+    },
+    {
+      "title": "Signierstunde mit Ingo Siegner",
+      "date": "2026-12-07",
+      "venue": "Buchhandlung Leuenhagen & Paris",
+      "category": "Kinder & Jugendliche",
+      "url": "https://www.hannover.de/Veranstaltungskalender/Kinder-Jugendliche/Signierstunde-mit-Ingo-Siegner",
+      "featured": false
+    },
+    {
+      "title": "Wintermarkt in der Tourist Infomation",
+      "date": "2026-12-07",
+      "venue": "Tourist Information am Hauptbahnhof",
+      "category": "Märkte",
+      "url": "https://www.hannover.de/Veranstaltungskalender/M%C3%A4rkte/Wintermarkt-in-der-Tourist-Infomation",
+      "featured": false
+    },
+    {
+      "title": "Die große Mixed-Comedy-Show",
+      "date": "2026-12-08",
+      "venue": "Béi Chéz Heinz",
+      "category": "Bühnen",
+      "url": "https://www.hannover.de/Veranstaltungskalender/B%C3%BChnen/Die-gro%C3%9Fe-Mixed-Comedy-Show",
+      "featured": false
+    },
+    {
+      "title": "GOP: Streng geheim!",
+      "date": "2026-12-08",
+      "venue": "GOP Varieté-Theater",
+      "category": "Bühnen",
+      "url": "https://www.hannover.de/Veranstaltungskalender/B%C3%BChnen/GOP-Streng-geheim",
       "featured": false
     },
     {
       "title": "Ich hab da so ein Gefühl",
-      "date": "2026-12-06",
+      "date": "2026-12-08",
       "venue": "Kulturzentrum Pavillon",
       "category": "Kinder & Jugendliche",
       "url": "https://www.hannover.de/Veranstaltungskalender/Kinder-Jugendliche/Ich-hab-da-so-ein-Gef%C3%BChl",
       "featured": false
     },
     {
-      "title": "Schattentheater selber machen | Familienangebot",
-      "date": "2026-12-06",
-      "venue": "Freizeitheim Vahrenwald",
-      "category": "Kinder & Jugendliche",
-      "url": "https://www.hannover.de/Veranstaltungskalender/Kinder-Jugendliche/Schattentheater-selber-machen-|-Familienangebot",
+      "title": "Romeo und Julia",
+      "date": "2026-12-08",
+      "venue": "Schauspielhaus",
+      "category": "Bühnen",
+      "url": "https://www.hannover.de/Veranstaltungskalender/B%C3%BChnen/Romeo-und-Julia",
       "featured": false
     },
     {
-      "title": "Singen von Anfang an",
-      "date": "2026-12-06",
-      "venue": "Stadtbibliothek",
+      "title": "Wichtelwerkstatt",
+      "date": "2026-12-08",
+      "venue": "Stadtteilzentrum Lister Turm",
       "category": "Kinder & Jugendliche",
-      "url": "https://www.hannover.de/Veranstaltungskalender/Kinder-Jugendliche/Singen-von-Anfang-an",
+      "url": "https://www.hannover.de/Veranstaltungskalender/Kinder-Jugendliche/Wichtelwerkstatt",
+      "featured": false
+    },
+    {
+      "title": "Willkommen in Mitmischingen – Wer hat hier das Sagen?",
+      "date": "2026-12-08",
+      "venue": "Kindermuseum Zinnober",
+      "category": "Kinder & Jugendliche",
+      "url": "https://www.hannover.de/Veranstaltungskalender/Kinder-Jugendliche/Willkommen-in-Mitmischingen-%E2%80%93-Wer-hat-hier-das-Sagen",
+      "featured": false
+    },
+    {
+      "title": "Wintertheater - Freddy + Flo",
+      "date": "2026-12-08",
+      "venue": "Leonore-Goldschmidt-Schule (IGS Hannover-Mühlenberg)",
+      "category": "Kinder & Jugendliche",
+      "url": "https://www.hannover.de/Veranstaltungskalender/Kinder-Jugendliche/Wintertheater-Freddy-Flo",
+      "featured": false
+    },
+    {
+      "title": "A Christmas Carol",
+      "date": "2026-12-09",
+      "venue": "Theater am Aegi",
+      "category": "Bühnen",
+      "url": "https://www.hannover.de/Veranstaltungskalender/B%C3%BChnen/A-Christmas-Carol",
+      "featured": false
+    },
+    {
+      "title": "Entfällt: Yes Choir",
+      "date": "2026-12-09",
+      "venue": "Kulturzentrum Pavillon",
+      "category": "Bühnen",
+      "url": "https://www.hannover.de/Veranstaltungskalender/B%C3%BChnen/Entf%C3%A4llt-Yes-Choir",
+      "featured": false
+    },
+    {
+      "title": "Hänsel und Gretel",
+      "date": "2026-12-09",
+      "venue": "Opernhaus Hannover",
+      "category": "Bühnen",
+      "url": "https://www.hannover.de/Veranstaltungskalender/B%C3%BChnen/H%C3%A4nsel-und-Gretel",
       "featured": false
     },
     {
@@ -49,6 +185,14 @@
       "venue": "Bürgerhaus Misburg",
       "category": "Misburg-Anderten",
       "url": "https://www.hannover.de/Kultur-Freizeit/Freizeit-Sport/Freizeiteinrichtungen/Freizeitheime-Stadtteilzentren/B%C3%BCrgerhaus-Misburg/Alle-Veranstaltungen-Kurse"
+    },
+    {
+      "title": "Propadanga",
+      "date": "2026-12-09",
+      "venue": "Ballhof Zwei",
+      "category": "Bühnen",
+      "url": "https://www.hannover.de/Veranstaltungskalender/B%C3%BChnen/Propadanga",
+      "featured": false
     },
     {
       "title": "Hannover Indians vs. Herner EV Miners",
@@ -64,6 +208,22 @@
       "venue": "Bürgerhaus Misburg",
       "category": "Misburg-Anderten",
       "url": "https://www.hannover.de/Kultur-Freizeit/Freizeit-Sport/Freizeiteinrichtungen/Freizeitheime-Stadtteilzentren/B%C3%BCrgerhaus-Misburg/Alle-Veranstaltungen-Kurse/Zwischen-zwei-Weihnachtswelten",
+      "featured": false
+    },
+    {
+      "title": "Flohmarkt auf der Neuen Bult",
+      "date": "2026-12-12",
+      "venue": "Pferderennbahn Neue Bult",
+      "category": "Märkte",
+      "url": "https://www.hannover.de/Veranstaltungskalender/M%C3%A4rkte/Flohmarkt-auf-der-Neuen-Bult",
+      "featured": false
+    },
+    {
+      "title": "Georgengarten Parkrun",
+      "date": "2026-12-12",
+      "venue": "Georgengarten",
+      "category": "Sport",
+      "url": "https://www.hannover.de/Veranstaltungskalender/Sport/Georgengarten-Parkrun",
       "featured": false
     },
     {
@@ -137,6 +297,22 @@
       "featured": false
     },
     {
+      "title": "Hannover Indians vs. Tilburg Trappers",
+      "date": "2026-12-26",
+      "venue": "Eisstadion am Pferdeturm",
+      "category": "Sport",
+      "url": "https://www.hannover.de/Veranstaltungskalender/Sport/Hannover-Indians-vs.-Tilburg-Trappers",
+      "featured": false
+    },
+    {
+      "title": "Hannover Indians vs. KSW Icefighters Leipzig",
+      "date": "2026-12-30",
+      "venue": "Eisstadion am Pferdeturm",
+      "category": "Sport",
+      "url": "https://www.hannover.de/Veranstaltungskalender/Sport/Hannover-Indians-vs.-KSW-Icefighters-Leipzig",
+      "featured": false
+    },
+    {
       "title": "Stadtteilfest | Gemeinsam leuchten",
       "date": "2027-01-22",
       "venue": "Freizeitheim Vahrenwald",
@@ -174,6 +350,14 @@
       "venue": "Innenstadt Hannover",
       "category": "Feste & Festivals",
       "url": "https://www.hannover.de/Veranstaltungskalender/Feste-Festivals/Karnevalsumzug-2027",
+      "featured": false
+    },
+    {
+      "title": "Ball des Sports",
+      "date": "2027-02-12",
+      "venue": "Kuppelsaal im HCC",
+      "category": "Feste & Festivals",
+      "url": "https://www.hannover.de/Veranstaltungskalender/Feste-Festivals/Ball-des-Sports",
       "featured": false
     },
     {
@@ -230,14 +414,6 @@
       "venue": "Messeparkplatz West",
       "category": "Feste & Festivals",
       "url": "https://www.hannover.de/Veranstaltungskalender/Feste-Festivals/44.-Maik%C3%A4fertreffen",
-      "featured": false
-    },
-    {
-      "title": "27. Hannoversche Pflanzentage",
-      "date": "2027-05-08",
-      "venue": "Stadtpark Hannover",
-      "category": "Feste & Festivals",
-      "url": "https://www.hannover.de/Veranstaltungskalender/Feste-Festivals/27.-Hannoversche-Pflanzentage",
       "featured": false
     }
   ]

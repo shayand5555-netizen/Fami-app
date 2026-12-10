@@ -1,141 +1,30 @@
 {
-  "updatedAt": "2026-12-09T17:55:48.548Z",
+  "updatedAt": "2026-12-10T19:42:46.292Z",
   "region": "Hannover",
   "source": "Hannover.de",
   "events": [
     {
-      "title": "A Christmas Carol",
-      "date": "2026-12-09",
-      "venue": "Theater am Aegi",
-      "category": "Bühnen",
-      "url": "https://www.hannover.de/Veranstaltungskalender/B%C3%BChnen/A-Christmas-Carol",
-      "featured": false
-    },
-    {
       "title": "Adventskalender an der Leine",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "venue": "Stadtteilzentrum Lister Turm",
       "category": "Kinder & Jugendliche",
       "url": "https://www.hannover.de/Veranstaltungskalender/Kinder-Jugendliche/Adventskalender-an-der-Leine",
       "featured": false
     },
     {
-      "title": "Antigone im Mittwoch:Theater",
-      "date": "2026-12-09",
-      "venue": "Mittwoch:Theater",
-      "category": "Bühnen",
-      "url": "https://www.hannover.de/Veranstaltungskalender/B%C3%BChnen/Antigone-im-Mittwoch-Theater",
-      "featured": false
-    },
-    {
-      "title": "Bilderbuchkino in der Zentralbibliothek",
-      "date": "2026-12-09",
-      "venue": "Stadtbibliothek",
-      "category": "Kinder & Jugendliche",
-      "url": "https://www.hannover.de/Veranstaltungskalender/Kinder-Jugendliche/Bilderbuchkino-in-der-Zentralbibliothek",
-      "featured": false
-    },
-    {
-      "title": "Entfällt: Yes Choir",
-      "date": "2026-12-09",
-      "venue": "Kulturzentrum Pavillon",
-      "category": "Bühnen",
-      "url": "https://www.hannover.de/Veranstaltungskalender/B%C3%BChnen/Entf%C3%A4llt-Yes-Choir",
+      "title": "Brettspiele von Klein auf für Familien",
+      "date": "2026-12-10",
+      "venue": "Freizeitheim Vahrenwald",
+      "category": "Kostenlos",
+      "url": "https://www.hannover.de/Veranstaltungskalender/Kostenlos/Brettspiele-von-Klein-auf-f%C3%BCr-Familien",
       "featured": false
     },
     {
       "title": "GOP: Streng geheim!",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "venue": "GOP Varieté-Theater",
       "category": "Bühnen",
       "url": "https://www.hannover.de/Veranstaltungskalender/B%C3%BChnen/GOP-Streng-geheim",
-      "featured": false
-    },
-    {
-      "title": "Hannover Kiosk",
-      "date": "2026-12-09",
-      "venue": "Hannover Kiosk",
-      "category": "Kostenlos",
-      "url": "https://www.hannover.de/Veranstaltungskalender/Kostenlos/Hannover-Kiosk",
-      "featured": false
-    },
-    {
-      "title": "Kleine Werkstatt am Abend",
-      "date": "2026-12-09",
-      "venue": "Freizeitheim Vahrenwald",
-      "category": "Kostenlos",
-      "url": "https://www.hannover.de/Veranstaltungskalender/Kostenlos/Kleine-Werkstatt-am-Abend",
-      "featured": false
-    },
-    {
-      "title": "La Bohème",
-      "date": "2026-12-09",
-      "venue": "Opernhaus Hannover",
-      "category": "Bühnen",
-      "url": "https://www.hannover.de/Veranstaltungskalender/B%C3%BChnen/La-Boh%C3%A8me",
-      "featured": false
-    },
-    {
-      "title": "Lebendiger Adventskalender 2026 in Misburg-Anderten",
-      "date": "2026-12-09",
-      "venue": "Verschiedene Veranstaltungsorte in Hannover",
-      "category": "Misburg-Anderten",
-      "url": "https://www.hannover.de/Kultur-Freizeit/Freizeit-Sport/Freizeiteinrichtungen/Freizeitheime-Stadtteilzentren/B%C3%BCrgerhaus-Misburg/Alle-Veranstaltungen-Kurse/Lebendiger-Adventskalender-2026-in-Misburg-Anderten",
-      "featured": false
-    },
-    {
-      "title": "Offener Palettengarten Misburg-Anderten",
-      "date": "2026-12-09",
-      "venue": "Bürgerhaus Misburg",
-      "category": "Misburg-Anderten",
-      "url": "https://www.hannover.de/Kultur-Freizeit/Freizeit-Sport/Freizeiteinrichtungen/Freizeitheime-Stadtteilzentren/B%C3%BCrgerhaus-Misburg/Alle-Veranstaltungen-Kurse"
-    },
-    {
-      "title": "Propadanga",
-      "date": "2026-12-09",
-      "venue": "Ballhof Zwei",
-      "category": "Bühnen",
-      "url": "https://www.hannover.de/Veranstaltungskalender/B%C3%BChnen/Propadanga",
-      "featured": false
-    },
-    {
-      "title": "Sea Life Hannover: Von der Leine bis zum Tropenwald",
-      "date": "2026-12-09",
-      "venue": "SEA LIFE Hannover",
-      "category": "Kinder & Jugendliche",
-      "url": "https://www.hannover.de/Veranstaltungskalender/Kinder-Jugendliche/Sea-Life-Hannover-Von-der-Leine-bis-zum-Tropenwald",
-      "featured": false
-    },
-    {
-      "title": "Städte weiter gedacht",
-      "date": "2026-12-09",
-      "venue": "Leibniz.Mitte",
-      "category": "Kostenlos",
-      "url": "https://www.hannover.de/Veranstaltungskalender/Kostenlos/St%C3%A4dte-weiter-gedacht",
-      "featured": false
-    },
-    {
-      "title": "Willkommen in Mitmischingen – Wer hat hier das Sagen?",
-      "date": "2026-12-09",
-      "venue": "Kindermuseum Zinnober",
-      "category": "Kinder & Jugendliche",
-      "url": "https://www.hannover.de/Veranstaltungskalender/Kinder-Jugendliche/Willkommen-in-Mitmischingen-%E2%80%93-Wer-hat-hier-das-Sagen",
-      "featured": false
-    },
-    {
-      "title": "Wintermarkt in der Tourist Infomation",
-      "date": "2026-12-09",
-      "venue": "Tourist Information am Hauptbahnhof",
-      "category": "Märkte",
-      "url": "https://www.hannover.de/Veranstaltungskalender/M%C3%A4rkte/Wintermarkt-in-der-Tourist-Infomation",
-      "featured": false
-    },
-    {
-      "title": "Wintervarieté: Flow – where art moves",
-      "date": "2026-12-09",
-      "venue": "Orangerie Herrenhausen",
-      "category": "Bühnen",
-      "url": "https://www.hannover.de/Veranstaltungskalender/B%C3%BChnen/Wintervariet%C3%A9-Flow-%E2%80%93-where-art-moves",
       "featured": false
     },
     {
@@ -147,19 +36,43 @@
       "featured": false
     },
     {
-      "title": "Ich hab da so ein Gefühl",
+      "title": "Hannover Kiosk",
       "date": "2026-12-10",
-      "venue": "Kulturzentrum Pavillon",
-      "category": "Kinder & Jugendliche",
-      "url": "https://www.hannover.de/Veranstaltungskalender/Kinder-Jugendliche/Ich-hab-da-so-ein-Gef%C3%BChl",
+      "venue": "Hannover Kiosk",
+      "category": "Kostenlos",
+      "url": "https://www.hannover.de/Veranstaltungskalender/Kostenlos/Hannover-Kiosk",
       "featured": false
     },
     {
-      "title": "Offener Spielenachmittag",
+      "title": "Lebendiger Adventskalender 2026 in Misburg-Anderten",
       "date": "2026-12-10",
-      "venue": "Stadtbibliothek",
+      "venue": "Verschiedene Veranstaltungsorte in Hannover",
+      "category": "Misburg-Anderten",
+      "url": "https://www.hannover.de/Kultur-Freizeit/Freizeit-Sport/Freizeiteinrichtungen/Freizeitheime-Stadtteilzentren/B%C3%BCrgerhaus-Misburg/Alle-Veranstaltungen-Kurse/Lebendiger-Adventskalender-2026-in-Misburg-Anderten",
+      "featured": false
+    },
+    {
+      "title": "Sea Life Hannover: Von der Leine bis zum Tropenwald",
+      "date": "2026-12-10",
+      "venue": "SEA LIFE Hannover",
       "category": "Kinder & Jugendliche",
-      "url": "https://www.hannover.de/Veranstaltungskalender/Kinder-Jugendliche/Offener-Spielenachmittag",
+      "url": "https://www.hannover.de/Veranstaltungskalender/Kinder-Jugendliche/Sea-Life-Hannover-Von-der-Leine-bis-zum-Tropenwald",
+      "featured": false
+    },
+    {
+      "title": "Willkommen in Mitmischingen – Wer hat hier das Sagen?",
+      "date": "2026-12-10",
+      "venue": "Kindermuseum Zinnober",
+      "category": "Kinder & Jugendliche",
+      "url": "https://www.hannover.de/Veranstaltungskalender/Kinder-Jugendliche/Willkommen-in-Mitmischingen-%E2%80%93-Wer-hat-hier-das-Sagen",
+      "featured": false
+    },
+    {
+      "title": "Wintermarkt in der Tourist Infomation",
+      "date": "2026-12-10",
+      "venue": "Tourist Information am Hauptbahnhof",
+      "category": "Märkte",
+      "url": "https://www.hannover.de/Veranstaltungskalender/M%C3%A4rkte/Wintermarkt-in-der-Tourist-Infomation",
       "featured": false
     },
     {
@@ -171,6 +84,14 @@
       "featured": false
     },
     {
+      "title": "Wintervarieté: Flow – where art moves",
+      "date": "2026-12-10",
+      "venue": "Orangerie Herrenhausen",
+      "category": "Bühnen",
+      "url": "https://www.hannover.de/Veranstaltungskalender/B%C3%BChnen/Wintervariet%C3%A9-Flow-%E2%80%93-where-art-moves",
+      "featured": false
+    },
+    {
       "title": "Zum letzten Mal: Romeo und Julia (Ballett)",
       "date": "2026-12-10",
       "venue": "Opernhaus Hannover",
@@ -179,11 +100,59 @@
       "featured": false
     },
     {
+      "title": "Burn, Baby, Burn!",
+      "date": "2026-12-11",
+      "venue": "Schauspielhaus",
+      "category": "Bühnen",
+      "url": "https://www.hannover.de/Veranstaltungskalender/B%C3%BChnen/Burn,-Baby,-Burn",
+      "featured": false
+    },
+    {
+      "title": "Comedy mit Quichotte: Guter Dinge",
+      "date": "2026-12-11",
+      "venue": "Warenannahme (Faust-Gelände)",
+      "category": "Bühnen",
+      "url": "https://www.hannover.de/Veranstaltungskalender/B%C3%BChnen/Comedy-mit-Quichotte-Guter-Dinge",
+      "featured": false
+    },
+    {
+      "title": "Der Großinquisitor",
+      "date": "2026-12-11",
+      "venue": "Ballhof Zwei",
+      "category": "Bühnen",
+      "url": "https://www.hannover.de/Veranstaltungskalender/B%C3%BChnen/Der-Gro%C3%9Finquisitor",
+      "featured": false
+    },
+    {
       "title": "Hannover Indians vs. Herner EV Miners",
       "date": "2026-12-11",
       "venue": "Eisstadion am Pferdeturm",
       "category": "Sport",
       "url": "https://www.hannover.de/Veranstaltungskalender/Sport/Hannover-Indians-vs.-Herner-EV-Miners",
+      "featured": false
+    },
+    {
+      "title": "Hänsel und Gretel",
+      "date": "2026-12-11",
+      "venue": "Opernhaus Hannover",
+      "category": "Bühnen",
+      "url": "https://www.hannover.de/Veranstaltungskalender/B%C3%BChnen/H%C3%A4nsel-und-Gretel",
+      "featured": false
+    },
+    {
+      "title": "Infos zur Vorsorgevollmacht in Garbsen",
+      "date": "2026-12-11",
+      "venue": "Rathaus der Stadt Garbsen",
+      "category": "Kostenlos",
+      "url": "https://www.hannover.de/Veranstaltungskalender/Kostenlos/Infos-zur-Vorsorgevollmacht-in-Garbsen",
+      "featured": false
+    },
+    {
+      "title": "Kuss der Spinnenfrau",
+      "date": "2026-12-11",
+      "venue": "Opernhaus Hannover",
+      "category": "Bühnen",
+      "url": "https://www.hannover.de/Veranstaltungskalender/B%C3%BChnen/Kuss-der-Spinnenfrau",
       "featured": false
     },
     {
@@ -235,11 +204,35 @@
       "featured": false
     },
     {
+      "title": "Hänsel und Gretel",
+      "date": "2026-12-12",
+      "venue": "MeRz Theater",
+      "category": "Kinder & Jugendliche",
+      "url": "https://www.hannover.de/Veranstaltungskalender/Kinder-Jugendliche/H%C3%A4nsel-und-Gretel",
+      "featured": false
+    },
+    {
+      "title": "Jim Knopf und die Wilde 13",
+      "date": "2026-12-12",
+      "venue": "GOP Varieté",
+      "category": "Kinder & Jugendliche",
+      "url": "https://www.hannover.de/Veranstaltungskalender/Kinder-Jugendliche/Jim-Knopf-und-die-Wilde-13",
+      "featured": false
+    },
+    {
       "title": "Vintage Wonderland",
       "date": "2026-12-12",
       "venue": "Vintage Wonderland",
       "category": "Märkte",
       "url": "https://www.hannover.de/Veranstaltungskalender/M%C3%A4rkte/Vintage-Wonderland",
+      "featured": false
+    },
+    {
+      "title": "Weihnachtsstück \"Der Zauberer von OZ\"",
+      "date": "2026-12-12",
+      "venue": "Stadtteilzentrum Lister Turm",
+      "category": "Kinder & Jugendliche",
+      "url": "https://www.hannover.de/Veranstaltungskalender/Kinder-Jugendliche/Weihnachtsst%C3%BCck-%22Der-Zauberer-von-OZ%22",
       "featured": false
     },
     {

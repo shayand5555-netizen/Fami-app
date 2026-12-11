@@ -1,126 +1,14 @@
 {
-  "updatedAt": "2026-12-10T19:42:46.292Z",
+  "updatedAt": "2026-12-11T20:54:01.102Z",
   "region": "Hannover",
   "source": "Hannover.de",
   "events": [
-    {
-      "title": "Adventskalender an der Leine",
-      "date": "2026-12-10",
-      "venue": "Stadtteilzentrum Lister Turm",
-      "category": "Kinder & Jugendliche",
-      "url": "https://www.hannover.de/Veranstaltungskalender/Kinder-Jugendliche/Adventskalender-an-der-Leine",
-      "featured": false
-    },
-    {
-      "title": "Brettspiele von Klein auf für Familien",
-      "date": "2026-12-10",
-      "venue": "Freizeitheim Vahrenwald",
-      "category": "Kostenlos",
-      "url": "https://www.hannover.de/Veranstaltungskalender/Kostenlos/Brettspiele-von-Klein-auf-f%C3%BCr-Familien",
-      "featured": false
-    },
-    {
-      "title": "GOP: Streng geheim!",
-      "date": "2026-12-10",
-      "venue": "GOP Varieté-Theater",
-      "category": "Bühnen",
-      "url": "https://www.hannover.de/Veranstaltungskalender/B%C3%BChnen/GOP-Streng-geheim",
-      "featured": false
-    },
-    {
-      "title": "Hamlet: R2D2 or not 2B2",
-      "date": "2026-12-10",
-      "venue": "Schauspielhaus",
-      "category": "Bühnen",
-      "url": "https://www.hannover.de/Veranstaltungskalender/B%C3%BChnen/Hamlet-R2D2-or-not-2B2",
-      "featured": false
-    },
-    {
-      "title": "Hannover Kiosk",
-      "date": "2026-12-10",
-      "venue": "Hannover Kiosk",
-      "category": "Kostenlos",
-      "url": "https://www.hannover.de/Veranstaltungskalender/Kostenlos/Hannover-Kiosk",
-      "featured": false
-    },
-    {
-      "title": "Lebendiger Adventskalender 2026 in Misburg-Anderten",
-      "date": "2026-12-10",
-      "venue": "Verschiedene Veranstaltungsorte in Hannover",
-      "category": "Misburg-Anderten",
-      "url": "https://www.hannover.de/Kultur-Freizeit/Freizeit-Sport/Freizeiteinrichtungen/Freizeitheime-Stadtteilzentren/B%C3%BCrgerhaus-Misburg/Alle-Veranstaltungen-Kurse/Lebendiger-Adventskalender-2026-in-Misburg-Anderten",
-      "featured": false
-    },
-    {
-      "title": "Sea Life Hannover: Von der Leine bis zum Tropenwald",
-      "date": "2026-12-10",
-      "venue": "SEA LIFE Hannover",
-      "category": "Kinder & Jugendliche",
-      "url": "https://www.hannover.de/Veranstaltungskalender/Kinder-Jugendliche/Sea-Life-Hannover-Von-der-Leine-bis-zum-Tropenwald",
-      "featured": false
-    },
-    {
-      "title": "Willkommen in Mitmischingen – Wer hat hier das Sagen?",
-      "date": "2026-12-10",
-      "venue": "Kindermuseum Zinnober",
-      "category": "Kinder & Jugendliche",
-      "url": "https://www.hannover.de/Veranstaltungskalender/Kinder-Jugendliche/Willkommen-in-Mitmischingen-%E2%80%93-Wer-hat-hier-das-Sagen",
-      "featured": false
-    },
-    {
-      "title": "Wintermarkt in der Tourist Infomation",
-      "date": "2026-12-10",
-      "venue": "Tourist Information am Hauptbahnhof",
-      "category": "Märkte",
-      "url": "https://www.hannover.de/Veranstaltungskalender/M%C3%A4rkte/Wintermarkt-in-der-Tourist-Infomation",
-      "featured": false
-    },
-    {
-      "title": "Wintertheater - Freddy + Flo",
-      "date": "2026-12-10",
-      "venue": "Leonore-Goldschmidt-Schule (IGS Hannover-Mühlenberg)",
-      "category": "Kinder & Jugendliche",
-      "url": "https://www.hannover.de/Veranstaltungskalender/Kinder-Jugendliche/Wintertheater-Freddy-Flo",
-      "featured": false
-    },
-    {
-      "title": "Wintervarieté: Flow – where art moves",
-      "date": "2026-12-10",
-      "venue": "Orangerie Herrenhausen",
-      "category": "Bühnen",
-      "url": "https://www.hannover.de/Veranstaltungskalender/B%C3%BChnen/Wintervariet%C3%A9-Flow-%E2%80%93-where-art-moves",
-      "featured": false
-    },
-    {
-      "title": "Zum letzten Mal: Romeo und Julia (Ballett)",
-      "date": "2026-12-10",
-      "venue": "Opernhaus Hannover",
-      "category": "Bühnen",
-      "url": "https://www.hannover.de/Veranstaltungskalender/B%C3%BChnen/Zum-letzten-Mal-Romeo-und-Julia-Ballett",
-      "featured": false
-    },
     {
       "title": "Burn, Baby, Burn!",
       "date": "2026-12-11",
       "venue": "Schauspielhaus",
       "category": "Bühnen",
       "url": "https://www.hannover.de/Veranstaltungskalender/B%C3%BChnen/Burn,-Baby,-Burn",
-      "featured": false
-    },
-    {
-      "title": "Comedy mit Quichotte: Guter Dinge",
-      "date": "2026-12-11",
-      "venue": "Warenannahme (Faust-Gelände)",
-      "category": "Bühnen",
-      "url": "https://www.hannover.de/Veranstaltungskalender/B%C3%BChnen/Comedy-mit-Quichotte-Guter-Dinge",
-      "featured": false
-    },
-    {
-      "title": "Der Großinquisitor",
-      "date": "2026-12-11",
-      "venue": "Ballhof Zwei",
-      "category": "Bühnen",
-      "url": "https://www.hannover.de/Veranstaltungskalender/B%C3%BChnen/Der-Gro%C3%9Finquisitor",
       "featured": false
     },
     {
@@ -140,27 +28,11 @@
       "featured": false
     },
     {
-      "title": "Infos zur Vorsorgevollmacht in Garbsen",
-      "date": "2026-12-11",
-      "venue": "Rathaus der Stadt Garbsen",
-      "category": "Kostenlos",
-      "url": "https://www.hannover.de/Veranstaltungskalender/Kostenlos/Infos-zur-Vorsorgevollmacht-in-Garbsen",
-      "featured": false
-    },
-    {
       "title": "Kuss der Spinnenfrau",
       "date": "2026-12-11",
       "venue": "Opernhaus Hannover",
       "category": "Bühnen",
       "url": "https://www.hannover.de/Veranstaltungskalender/B%C3%BChnen/Kuss-der-Spinnenfrau",
-      "featured": false
-    },
-    {
-      "title": "Lebendiger Adventskalender - Bilderbuchkino",
-      "date": "2026-12-11",
-      "venue": "Stadtteilzentrum Weiße Rose",
-      "category": "Kinder & Jugendliche",
-      "url": "https://www.hannover.de/Veranstaltungskalender/Kinder-Jugendliche/Lebendiger-Adventskalender-Bilderbuchkino",
       "featured": false
     },
     {
@@ -172,11 +44,11 @@
       "featured": false
     },
     {
-      "title": "Vorlesenachmittage",
+      "title": "Schüler*innen schulen Senior*innen",
       "date": "2026-12-11",
-      "venue": "Museum August Kestner",
-      "category": "Kinder & Jugendliche",
-      "url": "https://www.hannover.de/Veranstaltungskalender/Kinder-Jugendliche/Vorlesenachmittage",
+      "venue": "Freizeitheim Vahrenwald",
+      "category": "Kostenlos",
+      "url": "https://www.hannover.de/Veranstaltungskalender/Kostenlos/Sch%C3%BCler*innen-schulen-Senior*innen",
       "featured": false
     },
     {
@@ -185,6 +57,22 @@
       "venue": "Bürgerhaus Misburg",
       "category": "Misburg-Anderten",
       "url": "https://www.hannover.de/Kultur-Freizeit/Freizeit-Sport/Freizeiteinrichtungen/Freizeitheime-Stadtteilzentren/B%C3%BCrgerhaus-Misburg/Alle-Veranstaltungen-Kurse/Zwischen-zwei-Weihnachtswelten",
+      "featured": false
+    },
+    {
+      "title": "Daheim",
+      "date": "2026-12-12",
+      "venue": "Neustädter Hof- und Stadtkirche",
+      "category": "Kostenlos",
+      "url": "https://www.hannover.de/Veranstaltungskalender/Kostenlos/Daheim",
+      "featured": false
+    },
+    {
+      "title": "Das offene Foyer der Staatsoper Hannover",
+      "date": "2026-12-12",
+      "venue": "Opernhaus Hannover",
+      "category": "Bühnen",
+      "url": "https://www.hannover.de/Veranstaltungskalender/B%C3%BChnen/Das-offene-Foyer-der-Staatsoper-Hannover",
       "featured": false
     },
     {
@@ -220,6 +108,22 @@
       "featured": false
     },
     {
+      "title": "La Bohème",
+      "date": "2026-12-12",
+      "venue": "Opernhaus Hannover",
+      "category": "Bühnen",
+      "url": "https://www.hannover.de/Veranstaltungskalender/B%C3%BChnen/La-Boh%C3%A8me",
+      "featured": false
+    },
+    {
+      "title": "SPIEL:ZEIT - Wintertheater \"Freddy und Flo\"",
+      "date": "2026-12-12",
+      "venue": "Stadtteilzentrum Weiße Rose",
+      "category": "Kinder & Jugendliche",
+      "url": "https://www.hannover.de/Veranstaltungskalender/Kinder-Jugendliche/SPIEL-ZEIT-Wintertheater-%22Freddy-und-Flo%22",
+      "featured": false
+    },
+    {
       "title": "Vintage Wonderland",
       "date": "2026-12-12",
       "venue": "Vintage Wonderland",
@@ -243,11 +147,19 @@
       "url": "https://www.hannover.de/Kultur-Freizeit/Freizeit-Sport/Shopping-M%C3%A4rkte/Wochen-Bauernm%C3%A4rkte/Wochenm%C3%A4rkte-in-der-Stadt/Wochenm%C3%A4rkte-nach-Stadtteilen/Wochenmarkt-Misburg"
     },
     {
+      "title": "Wokey Wokey",
+      "date": "2026-12-12",
+      "venue": "Ballhof Zwei",
+      "category": "Bühnen",
+      "url": "https://www.hannover.de/Veranstaltungskalender/B%C3%BChnen/Wokey-Wokey",
+      "featured": false
+    },
+    {
       "title": "\"Open Sunday“: Bewegung für Kids",
       "date": "2026-12-13",
       "venue": "Grundschule Fridtjof-Nansen-Schule",
-      "category": "Sport",
-      "url": "https://www.hannover.de/Veranstaltungskalender/Sport/%22Open-Sunday%E2%80%9C-Bewegung-f%C3%BCr-Kids",
+      "category": "Kinder & Jugendliche",
+      "url": "https://www.hannover.de/Veranstaltungskalender/Kinder-Jugendliche/%22Open-Sunday%E2%80%9C-Bewegung-f%C3%BCr-Kids",
       "featured": false
     },
     {

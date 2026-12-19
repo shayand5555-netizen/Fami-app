@@ -1,174 +1,14 @@
 {
-  "updatedAt": "2026-12-18T10:34:05.703Z",
+  "updatedAt": "2026-12-19T10:03:14.750Z",
   "region": "Hannover",
   "source": "Hannover.de",
   "events": [
     {
-      "title": "3D-Druck-Special: Weihnachtliche Druckideen",
-      "date": "2026-12-18",
-      "venue": "Stadtbibliothek",
-      "category": "Kinder & Jugendliche",
-      "url": "https://www.hannover.de/Veranstaltungskalender/Kinder-Jugendliche/3D-Druck-Special-Weihnachtliche-Druckideen",
-      "featured": false
-    },
-    {
-      "title": "Adventskalender an der Leine",
-      "date": "2026-12-18",
-      "venue": "Stadtteilzentrum Lister Turm",
-      "category": "Kinder & Jugendliche",
-      "url": "https://www.hannover.de/Veranstaltungskalender/Kinder-Jugendliche/Adventskalender-an-der-Leine",
-      "featured": false
-    },
-    {
-      "title": "Der Ring des Nibelungen",
-      "date": "2026-12-18",
-      "venue": "Ballhof Eins",
-      "category": "Bühnen",
-      "url": "https://www.hannover.de/Veranstaltungskalender/B%C3%BChnen/Der-Ring-des-Nibelungen",
-      "featured": false
-    },
-    {
-      "title": "Die Bösen Schwestern: Wir warten ...",
-      "date": "2026-12-18",
-      "venue": "Marlene Bar & Bühne",
-      "category": "Bühnen",
-      "url": "https://www.hannover.de/Veranstaltungskalender/B%C3%BChnen/Die-B%C3%B6sen-Schwestern-Wir-warten",
-      "featured": false
-    },
-    {
-      "title": "Entfällt: Sara Karas",
-      "date": "2026-12-18",
+      "title": "Ass-Dur",
+      "date": "2026-12-19",
       "venue": "Kulturzentrum Pavillon",
       "category": "Bühnen",
-      "url": "https://www.hannover.de/Veranstaltungskalender/B%C3%BChnen/Entf%C3%A4llt-Sara-Karas",
-      "featured": false
-    },
-    {
-      "title": "GOP: Streng geheim!",
-      "date": "2026-12-18",
-      "venue": "GOP Varieté-Theater",
-      "category": "Bühnen",
-      "url": "https://www.hannover.de/Veranstaltungskalender/B%C3%BChnen/GOP-Streng-geheim",
-      "featured": false
-    },
-    {
-      "title": "Hannover Kiosk",
-      "date": "2026-12-18",
-      "venue": "Hannover Kiosk",
-      "category": "Kostenlos",
-      "url": "https://www.hannover.de/Veranstaltungskalender/Kostenlos/Hannover-Kiosk",
-      "featured": false
-    },
-    {
-      "title": "Hannover Scorpions vs. Indians Hannover",
-      "date": "2026-12-18",
-      "venue": "Eisstadion Mellendorf",
-      "category": "Sport",
-      "url": "https://www.hannover.de/Veranstaltungskalender/Sport/Hannover-Scorpions-vs.-Indians-Hannover",
-      "featured": false
-    },
-    {
-      "title": "Ich will alles – oder nichts!",
-      "date": "2026-12-18",
-      "venue": "Schauspielhaus",
-      "category": "Bühnen",
-      "url": "https://www.hannover.de/Veranstaltungskalender/B%C3%BChnen/Ich-will-alles-%E2%80%93-oder-nichts",
-      "featured": false
-    },
-    {
-      "title": "Kreativ sein im Alter | Kurs für Senior*innen (60+)",
-      "date": "2026-12-18",
-      "venue": "Stadtteilzentrum Lister Turm",
-      "category": "Kostenlos",
-      "url": "https://www.hannover.de/Veranstaltungskalender/Kostenlos/Kreativ-sein-im-Alter-|-Kurs-f%C3%BCr-Senior*innen-60",
-      "featured": false
-    },
-    {
-      "title": "Kreativkurs für Jugendliche | Творчий курс для молоді",
-      "date": "2026-12-18",
-      "venue": "Stadtteilzentrum Lister Turm",
-      "category": "Kostenlos",
-      "url": "https://www.hannover.de/Veranstaltungskalender/Kostenlos/Kreativkurs-f%C3%BCr-Jugendliche-|-%D0%A2%D0%B2%D0%BE%D1%80%D1%87%D0%B8%D0%B9-%D0%BA%D1%83%D1%80%D1%81-%D0%B4%D0%BB%D1%8F-%D0%BC%D0%BE%D0%BB%D0%BE%D0%B4%D1%96",
-      "featured": false
-    },
-    {
-      "title": "KURZFILMTAG | Female Gaze",
-      "date": "2026-12-18",
-      "venue": "Freizeitheim Vahrenwald",
-      "category": "Kostenlos",
-      "url": "https://www.hannover.de/Veranstaltungskalender/Kostenlos/KURZFILMTAG-|-Female-Gaze",
-      "featured": false
-    },
-    {
-      "title": "Lebendiger Adventskalender - Kurzfilmtag",
-      "date": "2026-12-18",
-      "venue": "Stadtteilzentrum Weiße Rose",
-      "category": "Kinder & Jugendliche",
-      "url": "https://www.hannover.de/Veranstaltungskalender/Kinder-Jugendliche/Lebendiger-Adventskalender-Kurzfilmtag",
-      "featured": false
-    },
-    {
-      "title": "Lebendiger Adventskalender 2026 in Misburg-Anderten",
-      "date": "2026-12-18",
-      "venue": "Verschiedene Veranstaltungsorte in Hannover",
-      "category": "Misburg-Anderten",
-      "url": "https://www.hannover.de/Kultur-Freizeit/Freizeit-Sport/Freizeiteinrichtungen/Freizeitheime-Stadtteilzentren/B%C3%BCrgerhaus-Misburg/Alle-Veranstaltungen-Kurse/Lebendiger-Adventskalender-2026-in-Misburg-Anderten",
-      "featured": false
-    },
-    {
-      "title": "Puppentheater Petterson und Findus",
-      "date": "2026-12-18",
-      "venue": "Schützenplatz Hannover",
-      "category": "Kinder & Jugendliche",
-      "url": "https://www.hannover.de/Veranstaltungskalender/Kinder-Jugendliche/Puppentheater-Petterson-und-Findus",
-      "featured": false
-    },
-    {
-      "title": "Schüler*innen schulen Senior*innen",
-      "date": "2026-12-18",
-      "venue": "Freizeitheim Vahrenwald",
-      "category": "Kostenlos",
-      "url": "https://www.hannover.de/Veranstaltungskalender/Kostenlos/Sch%C3%BCler*innen-schulen-Senior*innen",
-      "featured": false
-    },
-    {
-      "title": "Schwanensee – Rotbarts Geschichte",
-      "date": "2026-12-18",
-      "venue": "Opernhaus Hannover",
-      "category": "Bühnen",
-      "url": "https://www.hannover.de/Veranstaltungskalender/B%C3%BChnen/Schwanensee-%E2%80%93-Rotbarts-Geschichte",
-      "featured": false
-    },
-    {
-      "title": "Sea Life Hannover: Von der Leine bis zum Tropenwald",
-      "date": "2026-12-18",
-      "venue": "SEA LIFE Hannover",
-      "category": "Kinder & Jugendliche",
-      "url": "https://www.hannover.de/Veranstaltungskalender/Kinder-Jugendliche/Sea-Life-Hannover-Von-der-Leine-bis-zum-Tropenwald",
-      "featured": false
-    },
-    {
-      "title": "Willkommen in Mitmischingen – Wer hat hier das Sagen?",
-      "date": "2026-12-18",
-      "venue": "Kindermuseum Zinnober",
-      "category": "Kinder & Jugendliche",
-      "url": "https://www.hannover.de/Veranstaltungskalender/Kinder-Jugendliche/Willkommen-in-Mitmischingen-%E2%80%93-Wer-hat-hier-das-Sagen",
-      "featured": false
-    },
-    {
-      "title": "Wintermarkt in der Tourist Infomation",
-      "date": "2026-12-18",
-      "venue": "Tourist Information am Hauptbahnhof",
-      "category": "Märkte",
-      "url": "https://www.hannover.de/Veranstaltungskalender/M%C3%A4rkte/Wintermarkt-in-der-Tourist-Infomation",
-      "featured": false
-    },
-    {
-      "title": "Wintervarieté: Flow – where art moves",
-      "date": "2026-12-18",
-      "venue": "Orangerie Herrenhausen",
-      "category": "Bühnen",
-      "url": "https://www.hannover.de/Veranstaltungskalender/B%C3%BChnen/Wintervariet%C3%A9-Flow-%E2%80%93-where-art-moves",
+      "url": "https://www.hannover.de/Veranstaltungskalender/B%C3%BChnen/Ass-Dur",
       "featured": false
     },
     {
@@ -204,6 +44,22 @@
       "featured": false
     },
     {
+      "title": "Haus zur Sonne",
+      "date": "2026-12-19",
+      "venue": "Schauspielhaus",
+      "category": "Bühnen",
+      "url": "https://www.hannover.de/Veranstaltungskalender/B%C3%BChnen/Haus-zur-Sonne",
+      "featured": false
+    },
+    {
+      "title": "Irish Christmas in Lehrte",
+      "date": "2026-12-19",
+      "venue": "Kurt-Hirschfeld-Forum",
+      "category": "Kostenlos",
+      "url": "https://www.hannover.de/Veranstaltungskalender/Kostenlos/Irish-Christmas-in-Lehrte",
+      "featured": false
+    },
+    {
       "title": "Jim Knopf und die Wilde 13",
       "date": "2026-12-19",
       "venue": "GOP Varieté",
@@ -227,11 +83,27 @@
       "url": "https://www.hannover.de/Kultur-Freizeit/Freizeit-Sport/Shopping-M%C3%A4rkte/Wochen-Bauernm%C3%A4rkte/Wochenm%C3%A4rkte-in-der-Stadt/Wochenm%C3%A4rkte-nach-Stadtteilen/Wochenmarkt-Misburg"
     },
     {
+      "title": "Britischer Advent",
+      "date": "2026-12-20",
+      "venue": "Basilika St. Clemens",
+      "category": "Kostenlos",
+      "url": "https://www.hannover.de/Veranstaltungskalender/Kostenlos/Britischer-Advent",
+      "featured": false
+    },
+    {
       "title": "Die Recken vs. SC Magdeburg",
       "date": "2026-12-20",
       "venue": "ZAG-Arena",
       "category": "Sport",
       "url": "https://www.hannover.de/Veranstaltungskalender/Sport/Die-Recken-vs.-SC-Magdeburg",
+      "featured": false
+    },
+    {
+      "title": "Familienkonzert des Mädchenchores Hannover",
+      "date": "2026-12-20",
+      "venue": "Christuskirche",
+      "category": "Kinder & Jugendliche",
+      "url": "https://www.hannover.de/Veranstaltungskalender/Kinder-Jugendliche/Familienkonzert-des-M%C3%A4dchenchores-Hannover",
       "featured": false
     },
     {
@@ -251,11 +123,43 @@
       "featured": false
     },
     {
+      "title": "Himmelsboten",
+      "date": "2026-12-20",
+      "venue": "Gartenkirche St. Marien",
+      "category": "Kostenlos",
+      "url": "https://www.hannover.de/Veranstaltungskalender/Kostenlos/Himmelsboten",
+      "featured": false
+    },
+    {
       "title": "Sonntagsworkshops: Widdewidde wie sie mir gefällt",
       "date": "2026-12-20",
       "venue": "Stadtbibliothek",
       "category": "Kinder & Jugendliche",
       "url": "https://www.hannover.de/Veranstaltungskalender/Kinder-Jugendliche/Sonntagsworkshops-Widdewidde-wie-sie-mir-gef%C3%A4llt",
+      "featured": false
+    },
+    {
+      "title": "Walk&Talk für Frauen* meets Winterdorf Lister Turm",
+      "date": "2026-12-20",
+      "venue": "Stadtteilzentrum Lister Turm",
+      "category": "Kostenlos",
+      "url": "https://www.hannover.de/Veranstaltungskalender/Kostenlos/Walk-Talk-f%C3%BCr-Frauen*-meets-Winterdorf-Lister-Turm",
+      "featured": false
+    },
+    {
+      "title": "Weihnachtskonzert: Winterklänge – mit Herz und Stimme",
+      "date": "2026-12-20",
+      "venue": "Gemeindesaal St. Adalbert",
+      "category": "Kostenlos",
+      "url": "https://www.hannover.de/Veranstaltungskalender/Kostenlos/Weihnachtskonzert-Winterkl%C3%A4nge-%E2%80%93-mit-Herz-und-Stimme",
+      "featured": false
+    },
+    {
+      "title": "Die Jugendgruppe BE:TwEEN 2026",
+      "date": "2026-12-21",
+      "venue": "Freizeitheim Vahrenwald",
+      "category": "Kinder & Jugendliche",
+      "url": "https://www.hannover.de/Veranstaltungskalender/Kinder-Jugendliche/Die-Jugendgruppe-BE-TwEEN-2026",
       "featured": false
     },
     {
@@ -296,6 +200,14 @@
       "venue": "Maschsee-Nordufer",
       "category": "Sport",
       "url": "https://www.hannover.de/Veranstaltungskalender/Sport/Silvesterlauf-2026",
+      "featured": false
+    },
+    {
+      "title": "Hannover Indians vs. Füchse Duisburg",
+      "date": "2027-01-08",
+      "venue": "Eisstadion am Pferdeturm",
+      "category": "Sport",
+      "url": "https://www.hannover.de/Veranstaltungskalender/Sport/Hannover-Indians-vs.-F%C3%BCchse-Duisburg",
       "featured": false
     },
     {

@@ -1,87 +1,8 @@
 {
-  "updatedAt": "2026-12-19T10:03:14.750Z",
+  "updatedAt": "2026-12-20T10:09:10.490Z",
   "region": "Hannover",
   "source": "Hannover.de",
   "events": [
-    {
-      "title": "Ass-Dur",
-      "date": "2026-12-19",
-      "venue": "Kulturzentrum Pavillon",
-      "category": "Bühnen",
-      "url": "https://www.hannover.de/Veranstaltungskalender/B%C3%BChnen/Ass-Dur",
-      "featured": false
-    },
-    {
-      "title": "Das offene Foyer der Staatsoper Hannover",
-      "date": "2026-12-19",
-      "venue": "Opernhaus Hannover",
-      "category": "Bühnen",
-      "url": "https://www.hannover.de/Veranstaltungskalender/B%C3%BChnen/Das-offene-Foyer-der-Staatsoper-Hannover",
-      "featured": false
-    },
-    {
-      "title": "Flohmarkt auf der Neuen Bult",
-      "date": "2026-12-19",
-      "venue": "Pferderennbahn Neue Bult",
-      "category": "Märkte",
-      "url": "https://www.hannover.de/Veranstaltungskalender/M%C3%A4rkte/Flohmarkt-auf-der-Neuen-Bult",
-      "featured": false
-    },
-    {
-      "title": "Georgengarten Parkrun",
-      "date": "2026-12-19",
-      "venue": "Georgengarten",
-      "category": "Sport",
-      "url": "https://www.hannover.de/Veranstaltungskalender/Sport/Georgengarten-Parkrun",
-      "featured": false
-    },
-    {
-      "title": "Hänsel und Gretel",
-      "date": "2026-12-19",
-      "venue": "Opernhaus Hannover",
-      "category": "Bühnen",
-      "url": "https://www.hannover.de/Veranstaltungskalender/B%C3%BChnen/H%C3%A4nsel-und-Gretel",
-      "featured": false
-    },
-    {
-      "title": "Haus zur Sonne",
-      "date": "2026-12-19",
-      "venue": "Schauspielhaus",
-      "category": "Bühnen",
-      "url": "https://www.hannover.de/Veranstaltungskalender/B%C3%BChnen/Haus-zur-Sonne",
-      "featured": false
-    },
-    {
-      "title": "Irish Christmas in Lehrte",
-      "date": "2026-12-19",
-      "venue": "Kurt-Hirschfeld-Forum",
-      "category": "Kostenlos",
-      "url": "https://www.hannover.de/Veranstaltungskalender/Kostenlos/Irish-Christmas-in-Lehrte",
-      "featured": false
-    },
-    {
-      "title": "Jim Knopf und die Wilde 13",
-      "date": "2026-12-19",
-      "venue": "GOP Varieté",
-      "category": "Kinder & Jugendliche",
-      "url": "https://www.hannover.de/Veranstaltungskalender/Kinder-Jugendliche/Jim-Knopf-und-die-Wilde-13",
-      "featured": false
-    },
-    {
-      "title": "Weihnachtsoratorium für Kinder und Familien",
-      "date": "2026-12-19",
-      "venue": "Neustädter Hof- und Stadtkirche",
-      "category": "Kinder & Jugendliche",
-      "url": "https://www.hannover.de/Veranstaltungskalender/Kinder-Jugendliche/Weihnachtsoratorium-f%C3%BCr-Kinder-und-Familien",
-      "featured": false
-    },
-    {
-      "title": "Wochenmarkt Misburg",
-      "date": "2026-12-19",
-      "venue": "Hinter der Alten Burg / Storchendamm, 30629 Hannover",
-      "category": "Misburg-Anderten",
-      "url": "https://www.hannover.de/Kultur-Freizeit/Freizeit-Sport/Shopping-M%C3%A4rkte/Wochen-Bauernm%C3%A4rkte/Wochenm%C3%A4rkte-in-der-Stadt/Wochenm%C3%A4rkte-nach-Stadtteilen/Wochenmarkt-Misburg"
-    },
     {
       "title": "Britischer Advent",
       "date": "2026-12-20",
@@ -139,6 +60,14 @@
       "featured": false
     },
     {
+      "title": "Tee mit den Royals",
+      "date": "2026-12-20",
+      "venue": "Museum Schloss Herrenhausen",
+      "category": "Bühnen",
+      "url": "https://www.hannover.de/Veranstaltungskalender/B%C3%BChnen/Tee-mit-den-Royals",
+      "featured": false
+    },
+    {
       "title": "Walk&Talk für Frauen* meets Winterdorf Lister Turm",
       "date": "2026-12-20",
       "venue": "Stadtteilzentrum Lister Turm",
@@ -160,6 +89,14 @@
       "venue": "Freizeitheim Vahrenwald",
       "category": "Kinder & Jugendliche",
       "url": "https://www.hannover.de/Veranstaltungskalender/Kinder-Jugendliche/Die-Jugendgruppe-BE-TwEEN-2026",
+      "featured": false
+    },
+    {
+      "title": "SPIELRAUM – Lust auf Theater? | Jugendtheatergruppe",
+      "date": "2026-12-21",
+      "venue": "Freizeitheim Vahrenwald",
+      "category": "Kinder & Jugendliche",
+      "url": "https://www.hannover.de/Veranstaltungskalender/Kinder-Jugendliche/SPIELRAUM-%E2%80%93-Lust-auf-Theater-|-Jugendtheatergruppe",
       "featured": false
     },
     {

@@ -1,86 +1,14 @@
 {
-  "updatedAt": "2026-12-20T10:09:10.490Z",
+  "updatedAt": "2026-12-21T11:50:02.838Z",
   "region": "Hannover",
   "source": "Hannover.de",
   "events": [
     {
-      "title": "Britischer Advent",
-      "date": "2026-12-20",
-      "venue": "Basilika St. Clemens",
-      "category": "Kostenlos",
-      "url": "https://www.hannover.de/Veranstaltungskalender/Kostenlos/Britischer-Advent",
-      "featured": false
-    },
-    {
-      "title": "Die Recken vs. SC Magdeburg",
-      "date": "2026-12-20",
-      "venue": "ZAG-Arena",
-      "category": "Sport",
-      "url": "https://www.hannover.de/Veranstaltungskalender/Sport/Die-Recken-vs.-SC-Magdeburg",
-      "featured": false
-    },
-    {
-      "title": "Familienkonzert des Mädchenchores Hannover",
-      "date": "2026-12-20",
-      "venue": "Christuskirche",
-      "category": "Kinder & Jugendliche",
-      "url": "https://www.hannover.de/Veranstaltungskalender/Kinder-Jugendliche/Familienkonzert-des-M%C3%A4dchenchores-Hannover",
-      "featured": false
-    },
-    {
-      "title": "Hannover 96 vs. 1. FC Kaiserslautern",
-      "date": "2026-12-20",
-      "venue": "Heinz-von-Heiden-Arena",
-      "category": "Sport",
-      "url": "https://www.hannover.de/Veranstaltungskalender/Sport/Hannover-96-vs.-1.-FC-Kaiserslautern",
-      "featured": false
-    },
-    {
-      "title": "Hänsel und Gretel",
-      "date": "2026-12-20",
-      "venue": "MeRz Theater",
-      "category": "Kinder & Jugendliche",
-      "url": "https://www.hannover.de/Veranstaltungskalender/Kinder-Jugendliche/H%C3%A4nsel-und-Gretel",
-      "featured": false
-    },
-    {
-      "title": "Himmelsboten",
-      "date": "2026-12-20",
-      "venue": "Gartenkirche St. Marien",
-      "category": "Kostenlos",
-      "url": "https://www.hannover.de/Veranstaltungskalender/Kostenlos/Himmelsboten",
-      "featured": false
-    },
-    {
-      "title": "Sonntagsworkshops: Widdewidde wie sie mir gefällt",
-      "date": "2026-12-20",
-      "venue": "Stadtbibliothek",
-      "category": "Kinder & Jugendliche",
-      "url": "https://www.hannover.de/Veranstaltungskalender/Kinder-Jugendliche/Sonntagsworkshops-Widdewidde-wie-sie-mir-gef%C3%A4llt",
-      "featured": false
-    },
-    {
-      "title": "Tee mit den Royals",
-      "date": "2026-12-20",
-      "venue": "Museum Schloss Herrenhausen",
-      "category": "Bühnen",
-      "url": "https://www.hannover.de/Veranstaltungskalender/B%C3%BChnen/Tee-mit-den-Royals",
-      "featured": false
-    },
-    {
-      "title": "Walk&Talk für Frauen* meets Winterdorf Lister Turm",
-      "date": "2026-12-20",
+      "title": "Adventskalender an der Leine",
+      "date": "2026-12-21",
       "venue": "Stadtteilzentrum Lister Turm",
-      "category": "Kostenlos",
-      "url": "https://www.hannover.de/Veranstaltungskalender/Kostenlos/Walk-Talk-f%C3%BCr-Frauen*-meets-Winterdorf-Lister-Turm",
-      "featured": false
-    },
-    {
-      "title": "Weihnachtskonzert: Winterklänge – mit Herz und Stimme",
-      "date": "2026-12-20",
-      "venue": "Gemeindesaal St. Adalbert",
-      "category": "Kostenlos",
-      "url": "https://www.hannover.de/Veranstaltungskalender/Kostenlos/Weihnachtskonzert-Winterkl%C3%A4nge-%E2%80%93-mit-Herz-und-Stimme",
+      "category": "Kinder & Jugendliche",
+      "url": "https://www.hannover.de/Veranstaltungskalender/Kinder-Jugendliche/Adventskalender-an-der-Leine",
       "featured": false
     },
     {
@@ -92,11 +20,155 @@
       "featured": false
     },
     {
+      "title": "Die rote Zora",
+      "date": "2026-12-21",
+      "venue": "Schauspielhaus",
+      "category": "Bühnen",
+      "url": "https://www.hannover.de/Veranstaltungskalender/B%C3%BChnen/Die-rote-Zora",
+      "featured": false
+    },
+    {
+      "title": "KURZFILMTAG: Weihnachten auf dünnem Eis",
+      "date": "2026-12-21",
+      "venue": "Stadtteilzentrum Lister Turm",
+      "category": "Kostenlos",
+      "url": "https://www.hannover.de/Veranstaltungskalender/Kostenlos/KURZFILMTAG-Weihnachten-auf-d%C3%BCnnem-Eis",
+      "featured": false
+    },
+    {
+      "title": "Lebendiger Adventskalender 2026 in Misburg-Anderten",
+      "date": "2026-12-21",
+      "venue": "Verschiedene Veranstaltungsorte in Hannover",
+      "category": "Misburg-Anderten",
+      "url": "https://www.hannover.de/Kultur-Freizeit/Freizeit-Sport/Freizeiteinrichtungen/Freizeitheime-Stadtteilzentren/B%C3%BCrgerhaus-Misburg/Alle-Veranstaltungen-Kurse/Lebendiger-Adventskalender-2026-in-Misburg-Anderten",
+      "featured": false
+    },
+    {
+      "title": "Puppentheater Petterson und Findus",
+      "date": "2026-12-21",
+      "venue": "Schützenplatz Hannover",
+      "category": "Kinder & Jugendliche",
+      "url": "https://www.hannover.de/Veranstaltungskalender/Kinder-Jugendliche/Puppentheater-Petterson-und-Findus",
+      "featured": false
+    },
+    {
+      "title": "Sea Life Hannover: Von der Leine bis zum Tropenwald",
+      "date": "2026-12-21",
+      "venue": "SEA LIFE Hannover",
+      "category": "Kinder & Jugendliche",
+      "url": "https://www.hannover.de/Veranstaltungskalender/Kinder-Jugendliche/Sea-Life-Hannover-Von-der-Leine-bis-zum-Tropenwald",
+      "featured": false
+    },
+    {
       "title": "SPIELRAUM – Lust auf Theater? | Jugendtheatergruppe",
       "date": "2026-12-21",
       "venue": "Freizeitheim Vahrenwald",
       "category": "Kinder & Jugendliche",
       "url": "https://www.hannover.de/Veranstaltungskalender/Kinder-Jugendliche/SPIELRAUM-%E2%80%93-Lust-auf-Theater-|-Jugendtheatergruppe",
+      "featured": false
+    },
+    {
+      "title": "Tidings of Joy",
+      "date": "2026-12-21",
+      "venue": "Markuskirche",
+      "category": "Kostenlos",
+      "url": "https://www.hannover.de/Veranstaltungskalender/Kostenlos/Tidings-of-Joy",
+      "featured": false
+    },
+    {
+      "title": "Willkommen in Mitmischingen – Wer hat hier das Sagen?",
+      "date": "2026-12-21",
+      "venue": "Kindermuseum Zinnober",
+      "category": "Kinder & Jugendliche",
+      "url": "https://www.hannover.de/Veranstaltungskalender/Kinder-Jugendliche/Willkommen-in-Mitmischingen-%E2%80%93-Wer-hat-hier-das-Sagen",
+      "featured": false
+    },
+    {
+      "title": "Wintermarkt in der Tourist Infomation",
+      "date": "2026-12-21",
+      "venue": "Tourist Information am Hauptbahnhof",
+      "category": "Märkte",
+      "url": "https://www.hannover.de/Veranstaltungskalender/M%C3%A4rkte/Wintermarkt-in-der-Tourist-Infomation",
+      "featured": false
+    },
+    {
+      "title": "Wort und Wunder",
+      "date": "2026-12-21",
+      "venue": "Marktkirche",
+      "category": "Kostenlos",
+      "url": "https://www.hannover.de/Veranstaltungskalender/Kostenlos/Wort-und-Wunder",
+      "featured": false
+    },
+    {
+      "title": "Die Weihnachtsgeschichte von Charles Dickens",
+      "date": "2026-12-22",
+      "venue": "Marlene Bar & Bühne",
+      "category": "Bühnen",
+      "url": "https://www.hannover.de/Veranstaltungskalender/B%C3%BChnen/Die-Weihnachtsgeschichte-von-Charles-Dickens",
+      "featured": false
+    },
+    {
+      "title": "Gewässer im Ziplock",
+      "date": "2026-12-22",
+      "venue": "Ballhof Eins",
+      "category": "Bühnen",
+      "url": "https://www.hannover.de/Veranstaltungskalender/B%C3%BChnen/Gew%C3%A4sser-im-Ziplock",
+      "featured": false
+    },
+    {
+      "title": "GOP: Streng geheim!",
+      "date": "2026-12-22",
+      "venue": "GOP Varieté-Theater",
+      "category": "Bühnen",
+      "url": "https://www.hannover.de/Veranstaltungskalender/B%C3%BChnen/GOP-Streng-geheim",
+      "featured": false
+    },
+    {
+      "title": "Hannoversches Weihnachts-Rudelsingen",
+      "date": "2026-12-22",
+      "venue": "Theater am Aegi",
+      "category": "Bühnen",
+      "url": "https://www.hannover.de/Veranstaltungskalender/B%C3%BChnen/Hannoversches-Weihnachts-Rudelsingen",
+      "featured": false
+    },
+    {
+      "title": "Jim Knopf und die Wilde 13",
+      "date": "2026-12-22",
+      "venue": "GOP Varieté",
+      "category": "Kinder & Jugendliche",
+      "url": "https://www.hannover.de/Veranstaltungskalender/Kinder-Jugendliche/Jim-Knopf-und-die-Wilde-13",
+      "featured": false
+    },
+    {
+      "title": "Schmidt's Katzen: Christmas Special",
+      "date": "2026-12-22",
+      "venue": "Kulturzentrum Pavillon",
+      "category": "Bühnen",
+      "url": "https://www.hannover.de/Veranstaltungskalender/B%C3%BChnen/Schmidt%27s-Katzen-Christmas-Special",
+      "featured": false
+    },
+    {
+      "title": "Schwanensee – Rotbarts Geschichte",
+      "date": "2026-12-22",
+      "venue": "Opernhaus Hannover",
+      "category": "Bühnen",
+      "url": "https://www.hannover.de/Veranstaltungskalender/B%C3%BChnen/Schwanensee-%E2%80%93-Rotbarts-Geschichte",
+      "featured": false
+    },
+    {
+      "title": "Schwindel",
+      "date": "2026-12-22",
+      "venue": "Schauspielhaus",
+      "category": "Bühnen",
+      "url": "https://www.hannover.de/Veranstaltungskalender/B%C3%BChnen/Schwindel",
+      "featured": false
+    },
+    {
+      "title": "Das Oberuferer Christgeburtspiel",
+      "date": "2026-12-23",
+      "venue": "MeRz Theater",
+      "category": "Kinder & Jugendliche",
+      "url": "https://www.hannover.de/Veranstaltungskalender/Kinder-Jugendliche/Das-Oberuferer-Christgeburtspiel",
       "featured": false
     },
     {
@@ -108,11 +180,35 @@
       "featured": false
     },
     {
+      "title": "Wintervarieté: Flow – where art moves",
+      "date": "2026-12-23",
+      "venue": "Orangerie Herrenhausen",
+      "category": "Bühnen",
+      "url": "https://www.hannover.de/Veranstaltungskalender/B%C3%BChnen/Wintervariet%C3%A9-Flow-%E2%80%93-where-art-moves",
+      "featured": false
+    },
+    {
+      "title": "Georgengarten Parkrun",
+      "date": "2026-12-26",
+      "venue": "Georgengarten",
+      "category": "Sport",
+      "url": "https://www.hannover.de/Veranstaltungskalender/Sport/Georgengarten-Parkrun",
+      "featured": false
+    },
+    {
       "title": "Hannover Indians vs. Tilburg Trappers",
       "date": "2026-12-26",
       "venue": "Eisstadion am Pferdeturm",
       "category": "Sport",
       "url": "https://www.hannover.de/Veranstaltungskalender/Sport/Hannover-Indians-vs.-Tilburg-Trappers",
+      "featured": false
+    },
+    {
+      "title": "3D-Druck-Konstruktion für Anfänger*innen",
+      "date": "2026-12-30",
+      "venue": "Stadtbibliothek",
+      "category": "Kinder & Jugendliche",
+      "url": "https://www.hannover.de/Veranstaltungskalender/Kinder-Jugendliche/3D-Druck-Konstruktion-f%C3%BCr-Anf%C3%A4nger*innen",
       "featured": false
     },
     {
@@ -140,11 +236,35 @@
       "featured": false
     },
     {
+      "title": "Taschenlampen Tour für Kinder und Jugendliche",
+      "date": "2027-01-02",
+      "venue": "Region Hannover",
+      "category": "Kinder & Jugendliche",
+      "url": "https://www.hannover.de/Veranstaltungskalender/Kinder-Jugendliche/Taschenlampen-Tour-f%C3%BCr-Kinder-und-Jugendliche",
+      "featured": false
+    },
+    {
       "title": "Hannover Indians vs. Füchse Duisburg",
       "date": "2027-01-08",
       "venue": "Eisstadion am Pferdeturm",
       "category": "Sport",
       "url": "https://www.hannover.de/Veranstaltungskalender/Sport/Hannover-Indians-vs.-F%C3%BCchse-Duisburg",
+      "featured": false
+    },
+    {
+      "title": "Flohmarkt auf der Neuen Bult",
+      "date": "2027-01-09",
+      "venue": "Pferderennbahn Neue Bult",
+      "category": "Märkte",
+      "url": "https://www.hannover.de/Veranstaltungskalender/M%C3%A4rkte/Flohmarkt-auf-der-Neuen-Bult",
+      "featured": false
+    },
+    {
+      "title": "Handball-WM in Hannover",
+      "date": "2027-01-20",
+      "venue": "ZAG-Arena",
+      "category": "Sport",
+      "url": "https://www.hannover.de/Veranstaltungskalender/Sport/Handball-WM-in-Hannover",
       "featured": false
     },
     {
@@ -161,6 +281,14 @@
       "venue": "Freizeitheim Döhren",
       "category": "Märkte",
       "url": "https://www.hannover.de/Veranstaltungskalender/M%C3%A4rkte/Ladies%27-Weekend-im-Januar",
+      "featured": false
+    },
+    {
+      "title": "Hannover 96 vs. Energie Cottbus",
+      "date": "2027-01-23",
+      "venue": "Heinz-von-Heiden-Arena",
+      "category": "Sport",
+      "url": "https://www.hannover.de/Veranstaltungskalender/Sport/Hannover-96-vs.-Energie-Cottbus",
       "featured": false
     },
     {
@@ -249,6 +377,14 @@
       "venue": "Messeparkplatz West",
       "category": "Feste & Festivals",
       "url": "https://www.hannover.de/Veranstaltungskalender/Feste-Festivals/44.-Maik%C3%A4fertreffen",
+      "featured": false
+    },
+    {
+      "title": "Ladies' Weekend im Juni",
+      "date": "2027-06-18",
+      "venue": "Freizeitheim Döhren",
+      "category": "Märkte",
+      "url": "https://www.hannover.de/Veranstaltungskalender/M%C3%A4rkte/Ladies%27-Weekend-im-Juni",
       "featured": false
     }
   ]

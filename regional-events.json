@@ -1,48 +1,8 @@
 {
-  "updatedAt": "2026-12-25T11:31:39.358Z",
+  "updatedAt": "2026-12-26T10:59:24.757Z",
   "region": "Hannover",
   "source": "Hannover.de",
   "events": [
-    {
-      "title": "Die rote Zora an Weihnachten",
-      "date": "2026-12-25",
-      "venue": "Schauspielhaus",
-      "category": "Bühnen",
-      "url": "https://www.hannover.de/Veranstaltungskalender/B%C3%BChnen/Die-rote-Zora-an-Weihnachten",
-      "featured": false
-    },
-    {
-      "title": "GOP: Streng geheim! an Weihnachten",
-      "date": "2026-12-25",
-      "venue": "GOP Varieté-Theater",
-      "category": "Bühnen",
-      "url": "https://www.hannover.de/Veranstaltungskalender/B%C3%BChnen/GOP-Streng-geheim!-an-Weihnachten",
-      "featured": false
-    },
-    {
-      "title": "Hänsel und Gretel an Weihnachten",
-      "date": "2026-12-25",
-      "venue": "Opernhaus Hannover",
-      "category": "Bühnen",
-      "url": "https://www.hannover.de/Veranstaltungskalender/B%C3%BChnen/H%C3%A4nsel-und-Gretel-an-Weihnachten",
-      "featured": false
-    },
-    {
-      "title": "Jim Knopf und die Wilde 13 an Weihnachten",
-      "date": "2026-12-25",
-      "venue": "GOP Varieté",
-      "category": "Bühnen",
-      "url": "https://www.hannover.de/Veranstaltungskalender/B%C3%BChnen/Jim-Knopf-und-die-Wilde-13-an-Weihnachten",
-      "featured": false
-    },
-    {
-      "title": "Wintervarieté an Weihnachten",
-      "date": "2026-12-25",
-      "venue": "Orangerie Herrenhausen",
-      "category": "Bühnen",
-      "url": "https://www.hannover.de/Veranstaltungskalender/B%C3%BChnen/Wintervariet%C3%A9-an-Weihnachten",
-      "featured": false
-    },
     {
       "title": "Georgengarten Parkrun",
       "date": "2026-12-26",

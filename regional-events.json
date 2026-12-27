@@ -1,46 +1,14 @@
 {
-  "updatedAt": "2026-12-26T10:59:24.757Z",
+  "updatedAt": "2026-12-27T11:10:28.365Z",
   "region": "Hannover",
   "source": "Hannover.de",
   "events": [
     {
-      "title": "Georgengarten Parkrun",
-      "date": "2026-12-26",
-      "venue": "Georgengarten",
-      "category": "Sport",
-      "url": "https://www.hannover.de/Veranstaltungskalender/Sport/Georgengarten-Parkrun",
-      "featured": false
-    },
-    {
-      "title": "Hannover Indians vs. Tilburg Trappers",
-      "date": "2026-12-26",
-      "venue": "Eisstadion am Pferdeturm",
-      "category": "Sport",
-      "url": "https://www.hannover.de/Veranstaltungskalender/Sport/Hannover-Indians-vs.-Tilburg-Trappers",
-      "featured": false
-    },
-    {
-      "title": "Nussknacker: Ballett in Zwei Akten",
-      "date": "2026-12-26",
-      "venue": "Theater am Aegi",
+      "title": "Iconic",
+      "date": "2026-12-27",
+      "venue": "Schauspielhaus",
       "category": "Bühnen",
-      "url": "https://www.hannover.de/Veranstaltungskalender/B%C3%BChnen/Nussknacker-Ballett-in-Zwei-Akten",
-      "featured": false
-    },
-    {
-      "title": "Nussknacker: Ballettmärchen mit Erzähler",
-      "date": "2026-12-26",
-      "venue": "Theater am Aegi",
-      "category": "Bühnen",
-      "url": "https://www.hannover.de/Veranstaltungskalender/B%C3%BChnen/Nussknacker-Ballettm%C3%A4rchen-mit-Erz%C3%A4hler",
-      "featured": false
-    },
-    {
-      "title": "Wokey Wokey an Weihnachten",
-      "date": "2026-12-26",
-      "venue": "Ballhof Eins",
-      "category": "Bühnen",
-      "url": "https://www.hannover.de/Veranstaltungskalender/B%C3%BChnen/Wokey-Wokey-an-Weihnachten",
+      "url": "https://www.hannover.de/Veranstaltungskalender/B%C3%BChnen/Iconic",
       "featured": false
     },
     {
@@ -52,11 +20,59 @@
       "featured": false
     },
     {
+      "title": "La Bohème",
+      "date": "2026-12-27",
+      "venue": "Opernhaus Hannover",
+      "category": "Bühnen",
+      "url": "https://www.hannover.de/Veranstaltungskalender/B%C3%BChnen/La-Boh%C3%A8me",
+      "featured": false
+    },
+    {
+      "title": "Der Ring des Nibelungen",
+      "date": "2026-12-28",
+      "venue": "Ballhof Eins",
+      "category": "Bühnen",
+      "url": "https://www.hannover.de/Veranstaltungskalender/B%C3%BChnen/Der-Ring-des-Nibelungen",
+      "featured": false
+    },
+    {
+      "title": "Blind",
+      "date": "2026-12-29",
+      "venue": "Ballhof Eins",
+      "category": "Bühnen",
+      "url": "https://www.hannover.de/Veranstaltungskalender/B%C3%BChnen/Blind",
+      "featured": false
+    },
+    {
       "title": "Rilke zwischen den Jahren",
       "date": "2026-12-29",
       "venue": "Kreuzkirche",
       "category": "Kostenlos",
       "url": "https://www.hannover.de/Veranstaltungskalender/Kostenlos/Rilke-zwischen-den-Jahren",
+      "featured": false
+    },
+    {
+      "title": "Romeo und Julia",
+      "date": "2026-12-29",
+      "venue": "Schauspielhaus",
+      "category": "Bühnen",
+      "url": "https://www.hannover.de/Veranstaltungskalender/B%C3%BChnen/Romeo-und-Julia",
+      "featured": false
+    },
+    {
+      "title": "Schwanensee: Ballett in Zwei Akten",
+      "date": "2026-12-29",
+      "venue": "Theater am Aegi",
+      "category": "Bühnen",
+      "url": "https://www.hannover.de/Veranstaltungskalender/B%C3%BChnen/Schwanensee-Ballett-in-Zwei-Akten",
+      "featured": false
+    },
+    {
+      "title": "Schwanensee: Ballettmärchen mit Erzähler",
+      "date": "2026-12-29",
+      "venue": "Theater am Aegi",
+      "category": "Bühnen",
+      "url": "https://www.hannover.de/Veranstaltungskalender/B%C3%BChnen/Schwanensee-Ballettm%C3%A4rchen-mit-Erz%C3%A4hler",
       "featured": false
     },
     {
@@ -225,6 +241,14 @@
       "venue": "Kuppelsaal im HCC",
       "category": "Feste & Festivals",
       "url": "https://www.hannover.de/Veranstaltungskalender/Feste-Festivals/Ball-des-Sports",
+      "featured": false
+    },
+    {
+      "title": "Die Recken vs. THW Kiel",
+      "date": "2027-02-14",
+      "venue": "ZAG-Arena",
+      "category": "Sport",
+      "url": "https://www.hannover.de/Veranstaltungskalender/Sport/Die-Recken-vs.-THW-Kiel",
       "featured": false
     },
     {

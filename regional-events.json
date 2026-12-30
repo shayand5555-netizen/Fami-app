@@ -1,112 +1,8 @@
 {
-  "updatedAt": "2026-12-29T12:33:38.017Z",
+  "updatedAt": "2026-12-30T11:54:17.689Z",
   "region": "Hannover",
   "source": "Hannover.de",
   "events": [
-    {
-      "title": "Blind",
-      "date": "2026-12-29",
-      "venue": "Ballhof Eins",
-      "category": "Bühnen",
-      "url": "https://www.hannover.de/Veranstaltungskalender/B%C3%BChnen/Blind",
-      "featured": false
-    },
-    {
-      "title": "GOP: Streng geheim!",
-      "date": "2026-12-29",
-      "venue": "GOP Varieté-Theater",
-      "category": "Bühnen",
-      "url": "https://www.hannover.de/Veranstaltungskalender/B%C3%BChnen/GOP-Streng-geheim",
-      "featured": false
-    },
-    {
-      "title": "Hannover Kiosk",
-      "date": "2026-12-29",
-      "venue": "Hannover Kiosk",
-      "category": "Kostenlos",
-      "url": "https://www.hannover.de/Veranstaltungskalender/Kostenlos/Hannover-Kiosk",
-      "featured": false
-    },
-    {
-      "title": "Jim Knopf und die Wilde 13",
-      "date": "2026-12-29",
-      "venue": "GOP Varieté",
-      "category": "Kinder & Jugendliche",
-      "url": "https://www.hannover.de/Veranstaltungskalender/Kinder-Jugendliche/Jim-Knopf-und-die-Wilde-13",
-      "featured": false
-    },
-    {
-      "title": "Puppentheater Petterson und Findus",
-      "date": "2026-12-29",
-      "venue": "Schützenplatz Hannover",
-      "category": "Kinder & Jugendliche",
-      "url": "https://www.hannover.de/Veranstaltungskalender/Kinder-Jugendliche/Puppentheater-Petterson-und-Findus",
-      "featured": false
-    },
-    {
-      "title": "Rilke zwischen den Jahren",
-      "date": "2026-12-29",
-      "venue": "Kreuzkirche",
-      "category": "Kostenlos",
-      "url": "https://www.hannover.de/Veranstaltungskalender/Kostenlos/Rilke-zwischen-den-Jahren",
-      "featured": false
-    },
-    {
-      "title": "Romeo und Julia",
-      "date": "2026-12-29",
-      "venue": "Schauspielhaus",
-      "category": "Bühnen",
-      "url": "https://www.hannover.de/Veranstaltungskalender/B%C3%BChnen/Romeo-und-Julia",
-      "featured": false
-    },
-    {
-      "title": "Schwanensee: Ballett in Zwei Akten",
-      "date": "2026-12-29",
-      "venue": "Theater am Aegi",
-      "category": "Bühnen",
-      "url": "https://www.hannover.de/Veranstaltungskalender/B%C3%BChnen/Schwanensee-Ballett-in-Zwei-Akten",
-      "featured": false
-    },
-    {
-      "title": "Schwanensee: Ballettmärchen mit Erzähler",
-      "date": "2026-12-29",
-      "venue": "Theater am Aegi",
-      "category": "Bühnen",
-      "url": "https://www.hannover.de/Veranstaltungskalender/B%C3%BChnen/Schwanensee-Ballettm%C3%A4rchen-mit-Erz%C3%A4hler",
-      "featured": false
-    },
-    {
-      "title": "Sea Life Hannover: Von der Leine bis zum Tropenwald",
-      "date": "2026-12-29",
-      "venue": "SEA LIFE Hannover",
-      "category": "Kinder & Jugendliche",
-      "url": "https://www.hannover.de/Veranstaltungskalender/Kinder-Jugendliche/Sea-Life-Hannover-Von-der-Leine-bis-zum-Tropenwald",
-      "featured": false
-    },
-    {
-      "title": "Willkommen in Mitmischingen – Wer hat hier das Sagen?",
-      "date": "2026-12-29",
-      "venue": "Kindermuseum Zinnober",
-      "category": "Kinder & Jugendliche",
-      "url": "https://www.hannover.de/Veranstaltungskalender/Kinder-Jugendliche/Willkommen-in-Mitmischingen-%E2%80%93-Wer-hat-hier-das-Sagen",
-      "featured": false
-    },
-    {
-      "title": "Wintervarieté: Flow – where art moves",
-      "date": "2026-12-29",
-      "venue": "Orangerie Herrenhausen",
-      "category": "Bühnen",
-      "url": "https://www.hannover.de/Veranstaltungskalender/B%C3%BChnen/Wintervariet%C3%A9-Flow-%E2%80%93-where-art-moves",
-      "featured": false
-    },
-    {
-      "title": "3D-Druck-Konstruktion für Anfänger*innen",
-      "date": "2026-12-30",
-      "venue": "Stadtbibliothek",
-      "category": "Kinder & Jugendliche",
-      "url": "https://www.hannover.de/Veranstaltungskalender/Kinder-Jugendliche/3D-Druck-Konstruktion-f%C3%BCr-Anf%C3%A4nger*innen",
-      "featured": false
-    },
     {
       "title": "Burn, Baby, Burn!",
       "date": "2026-12-30",
@@ -140,6 +36,22 @@
       "featured": false
     },
     {
+      "title": "Feuerwerk der Turnkunst: „hope“-Tournee",
+      "date": "2026-12-31",
+      "venue": "ZAG-Arena",
+      "category": "Bühnen",
+      "url": "https://www.hannover.de/Veranstaltungskalender/B%C3%BChnen/Feuerwerk-der-Turnkunst-%E2%80%9Ehope%E2%80%9C-Tournee",
+      "featured": false
+    },
+    {
+      "title": "Silvester 2026: Ganze Kerle! im Theater am Aegi",
+      "date": "2026-12-31",
+      "venue": "Theater am Aegi",
+      "category": "Bühnen",
+      "url": "https://www.hannover.de/Veranstaltungskalender/B%C3%BChnen/Silvester-2026-Ganze-Kerle!-im-Theater-am-Aegi",
+      "featured": false
+    },
+    {
       "title": "Silvester mit Desimo",
       "date": "2026-12-31",
       "venue": "Apollo-Kino",
@@ -164,6 +76,14 @@
       "featured": false
     },
     {
+      "title": "Kuss der Spinnenfrau",
+      "date": "2027-01-02",
+      "venue": "Opernhaus Hannover",
+      "category": "Bühnen",
+      "url": "https://www.hannover.de/Veranstaltungskalender/B%C3%BChnen/Kuss-der-Spinnenfrau",
+      "featured": false
+    },
+    {
       "title": "Taschenlampen Tour für Kinder und Jugendliche",
       "date": "2027-01-02",
       "venue": "Region Hannover",
@@ -185,6 +105,14 @@
       "venue": "Eisstadion am Pferdeturm",
       "category": "Sport",
       "url": "https://www.hannover.de/Veranstaltungskalender/Sport/Hannover-Indians-vs.-F%C3%BCchse-Duisburg",
+      "featured": false
+    },
+    {
+      "title": "Infos zur Vorsorgevollmacht in Pattensen",
+      "date": "2027-01-08",
+      "venue": "Rathaus Pattensen",
+      "category": "Kostenlos",
+      "url": "https://www.hannover.de/Veranstaltungskalender/Kostenlos/Infos-zur-Vorsorgevollmacht-in-Pattensen",
       "featured": false
     },
     {

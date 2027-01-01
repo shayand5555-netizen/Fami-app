@@ -1,40 +1,8 @@
 {
-  "updatedAt": "2026-12-31T12:20:43.458Z",
+  "updatedAt": "2027-01-01T12:50:01.991Z",
   "region": "Hannover",
   "source": "Hannover.de",
   "events": [
-    {
-      "title": "Feuerwerk der Turnkunst: „hope“-Tournee",
-      "date": "2026-12-31",
-      "venue": "ZAG-Arena",
-      "category": "Bühnen",
-      "url": "https://www.hannover.de/Veranstaltungskalender/B%C3%BChnen/Feuerwerk-der-Turnkunst-%E2%80%9Ehope%E2%80%9C-Tournee",
-      "featured": false
-    },
-    {
-      "title": "Silvester 2026: Ganze Kerle! im Theater am Aegi",
-      "date": "2026-12-31",
-      "venue": "Theater am Aegi",
-      "category": "Bühnen",
-      "url": "https://www.hannover.de/Veranstaltungskalender/B%C3%BChnen/Silvester-2026-Ganze-Kerle!-im-Theater-am-Aegi",
-      "featured": false
-    },
-    {
-      "title": "Silvester mit Desimo",
-      "date": "2026-12-31",
-      "venue": "Apollo-Kino",
-      "category": "Bühnen",
-      "url": "https://www.hannover.de/Veranstaltungskalender/B%C3%BChnen/Silvester-mit-Desimo",
-      "featured": false
-    },
-    {
-      "title": "Silvesterlauf 2026",
-      "date": "2026-12-31",
-      "venue": "Maschsee-Nordufer",
-      "category": "Sport",
-      "url": "https://www.hannover.de/Veranstaltungskalender/Sport/Silvesterlauf-2026",
-      "featured": false
-    },
     {
       "title": "Georgengarten Parkrun",
       "date": "2027-01-02",
@@ -60,6 +28,14 @@
       "featured": false
     },
     {
+      "title": "Romeo und Julia",
+      "date": "2027-01-02",
+      "venue": "Schauspielhaus",
+      "category": "Bühnen",
+      "url": "https://www.hannover.de/Veranstaltungskalender/B%C3%BChnen/Romeo-und-Julia",
+      "featured": false
+    },
+    {
       "title": "Taschenlampen Tour für Kinder und Jugendliche",
       "date": "2027-01-02",
       "venue": "Region Hannover",
@@ -81,6 +57,14 @@
       "venue": "Ballhof Zwei",
       "category": "Bühnen",
       "url": "https://www.hannover.de/Veranstaltungskalender/B%C3%BChnen/Wokey-Wokey",
+      "featured": false
+    },
+    {
+      "title": "Die rote Zora",
+      "date": "2027-01-03",
+      "venue": "Schauspielhaus",
+      "category": "Bühnen",
+      "url": "https://www.hannover.de/Veranstaltungskalender/B%C3%BChnen/Die-rote-Zora",
       "featured": false
     },
     {
@@ -281,6 +265,14 @@
       "venue": "Schützenplatz Hannover",
       "category": "Feste & Festivals",
       "url": "https://www.hannover.de/Veranstaltungskalender/Feste-Festivals/Fr%C3%BChlingsfest-Hannover-2027",
+      "featured": false
+    },
+    {
+      "title": "35. Hannover Marathon",
+      "date": "2027-04-11",
+      "venue": "Platz der Menschenrechte (ehemals Trammplatz)",
+      "category": "Sport",
+      "url": "https://www.hannover.de/Veranstaltungskalender/Sport/35.-Hannover-Marathon",
       "featured": false
     },
     {
